@@ -1,0 +1,1654 @@
+#EXTM3U
+# 广东移动内网
+# 生成时间: 2026-11-29 04:44:03
+# 规则: 分类列表每台一条主线路，其余线路见最底部备用线路分组
+
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="广东",广东卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227161/1.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="广东",深圳卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226688/1.m3u8
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="广东",大湾区卫视
+http://xch819.cn:7788/608917627
+#EXTINF:-1 tvg-name="广东珠江频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="广东",广东珠江频道
+http://xch819.cn:7788/639731952
+#EXTINF:-1 tvg-name="南方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8D%97%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="广东",南方影视
+http://bobohome.ignorelist.com:20247/migu?id=614961829
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="广东",嘉佳卡通
+http://bobohome.ignorelist.com:20247/migu?id=614952364
+
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="央视",CCTV1
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226737/1.m3u8
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="央视",CCTV2
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226739/1.m3u8
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" group-title="央视",CCTV3
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226720/1.m3u8
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="央视",CCTV4
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226725/1.m3u8
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" group-title="央视",CCTV5
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226731/1.m3u8
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5%2B.png" group-title="央视",CCTV5+
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226711/1.m3u8
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="央视",CCTV6
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226699/1.m3u8
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="央视",CCTV7
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226721/1.m3u8
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" group-title="央视",CCTV8
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226715/1.m3u8
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="央视",CCTV9
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226657/1.m3u8
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" group-title="央视",CCTV10
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226708/1.m3u8
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="央视",CCTV11
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226714/1.m3u8
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="央视",CCTV12
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226748/1.m3u8
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="央视",CCTV13
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226717/1.m3u8
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="央视",CCTV14
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226645/1.m3u8
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="央视",CCTV15
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226648/1.m3u8
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" group-title="央视",CCTV16
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226825/1.m3u8
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="央视",CCTV17
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226660/1.m3u8
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="央视",CGTN
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226666/1.m3u8
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV1.png" group-title="央视",CETV1
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226673/1.m3u8
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV2.png" group-title="央视",CETV2
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226718/1.m3u8
+#EXTINF:-1 tvg-name="CETV3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV3.png" group-title="央视",CETV3
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226722/1.m3u8
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV4.png" group-title="央视",CETV4
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226724/1.m3u8
+
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",湖南卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226698/1.m3u8
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视",东方卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226734/1.m3u8
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="卫视",北京卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226719/1.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视",浙江卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226690/1.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视",江苏卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226692/1.m3u8
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视",江西卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226726/1.m3u8
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",东南卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226670/1.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="卫视",厦门卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226695/1.m3u8
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视",广西卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226681/1.m3u8
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",海南卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226679/1.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="卫视",安徽卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226655/1.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="卫视",四川卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226659/1.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="卫视",贵州卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226672/1.m3u8
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",云南卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226709/1.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="卫视",重庆卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226680/1.m3u8
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="卫视",天津卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226686/1.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",湖北卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226713/1.m3u8
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",河北卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226684/1.m3u8
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",河南卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226668/1.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视",黑龙江卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226716/1.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="卫视",辽宁卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226689/1.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视",宁夏卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226691/1.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="卫视",山东卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226693/1.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="卫视",内蒙古卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226685/1.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",吉林卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226671/1.m3u8
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="卫视",青海卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226696/1.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="卫视",甘肃卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226662/1.m3u8
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视",山西卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226704/1.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视",陕西卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226707/1.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="卫视",新疆卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226700/1.m3u8
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="卫视",兵团卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226661/1.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视",西藏卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226710/1.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="卫视",海峡卫视
+http://bobohome.ignorelist.com:20247/migu?id=849119120
+#EXTINF:-1 tvg-name="中国农林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",中国农林卫视
+http://bobohome.ignorelist.com:20247/migu?id=956904896
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视",三沙卫视
+http://bobohome.ignorelist.com:20247/migu?id=961023778
+
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="少儿",卡酷少儿
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226677/1.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="少儿",金鹰卡通
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226674/1.m3u8
+#EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="少儿",哈哈炫动
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226703/1.m3u8
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E9%9D%92%E5%B0%91.png" group-title="少儿",睛彩青少
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226992/1.m3u8
+#EXTINF:-1 tvg-name="中学生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E5%AD%A6%E7%94%9F.png" group-title="少儿",中学生
+http://bobohome.ignorelist.com:20247/migu?id=708869532
+#EXTINF:-1 tvg-name="优漫卡通频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="少儿",优漫卡通频道
+http://bobohome.ignorelist.com:20247/migu?id=626064703
+#EXTINF:-1 tvg-name="海南广播电视总台少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="少儿",海南广播电视总台少儿频道
+http://bobohome.ignorelist.com:20247/migu?id=962067523
+#EXTINF:-1 tvg-name="经典动画大集合" group-title="少儿",经典动画大集合
+http://bobohome.ignorelist.com:20247/migu?id=629942219
+#EXTINF:-1 tvg-name="新动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E5%8A%A8%E6%BC%AB.png" group-title="少儿",新动漫
+http://xch819.cn:7788/961930269
+
+#EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="纪实",北京纪实科教
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226658/1.m3u8
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="纪实",金鹰纪实
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226667/1.m3u8
+#EXTINF:-1 tvg-name="老故事" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%80%81%E6%95%85%E4%BA%8B.png" group-title="纪实",老故事
+http://bobohome.ignorelist.com:20247/migu?id=884121956
+#EXTINF:-1 tvg-name="发现之旅" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="纪实",发现之旅
+http://bobohome.ignorelist.com:20247/migu?id=624878970
+#EXTINF:-1 tvg-name="熊猫频道1" group-title="纪实",熊猫频道1
+http://bobohome.ignorelist.com:20247/migu?id=609158151
+#EXTINF:-1 tvg-name="熊猫频道2" group-title="纪实",熊猫频道2
+http://bobohome.ignorelist.com:20247/migu?id=608933640
+#EXTINF:-1 tvg-name="熊猫频道3" group-title="纪实",熊猫频道3
+http://bobohome.ignorelist.com:20247/migu?id=608934619
+#EXTINF:-1 tvg-name="熊猫频道4" group-title="纪实",熊猫频道4
+http://bobohome.ignorelist.com:20247/migu?id=608934721
+#EXTINF:-1 tvg-name="熊猫频道5" group-title="纪实",熊猫频道5
+http://bobohome.ignorelist.com:20247/migu?id=608935104
+#EXTINF:-1 tvg-name="熊猫频道6" group-title="纪实",熊猫频道6
+http://bobohome.ignorelist.com:20247/migu?id=608935797
+#EXTINF:-1 tvg-name="熊猫频道7" group-title="纪实",熊猫频道7
+http://bobohome.ignorelist.com:20247/migu?id=609169286
+#EXTINF:-1 tvg-name="熊猫频道8" group-title="纪实",熊猫频道8
+http://bobohome.ignorelist.com:20247/migu?id=609169287
+#EXTINF:-1 tvg-name="熊猫频道9" group-title="纪实",熊猫频道9
+http://bobohome.ignorelist.com:20247/migu?id=609169226
+#EXTINF:-1 tvg-name="熊猫频道10" group-title="纪实",熊猫频道10
+http://bobohome.ignorelist.com:20247/migu?id=609169285
+
+#EXTINF:-1 tvg-name="哒啵电竞" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%93%92%E5%95%B5%E7%94%B5%E7%AB%9E.png" group-title="体育",哒啵电竞
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226891/1.m3u8
+#EXTINF:-1 tvg-name="哒啵赛事" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%93%92%E5%95%B5%E8%B5%9B%E4%BA%8B.png" group-title="体育",哒啵赛事
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226905/1.m3u8
+#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png" group-title="体育",睛彩竞技
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226870/1.m3u8
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="体育",睛彩篮球
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226952/1.m3u8
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E5%B9%BF%E5%9C%BA%E8%88%9E.png" group-title="体育",睛彩广场舞
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226933/1.m3u8
+#EXTINF:-1 tvg-name="赛事最经典" group-title="体育",赛事最经典
+http://bobohome.ignorelist.com:20247/migu?id=646596895
+#EXTINF:-1 tvg-name="体坛名栏汇" group-title="体育",体坛名栏汇
+http://bobohome.ignorelist.com:20247/migu?id=629943305
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="体育",四海钓鱼
+http://bobohome.ignorelist.com:20247/migu?id=637444975
+#EXTINF:-1 tvg-name="陕西体育休闲频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="体育",陕西体育休闲频道
+http://bobohome.ignorelist.com:20247/migu?id=956909356
+#EXTINF:-1 tvg-name="24小时城市联赛轮播台" group-title="体育",24小时城市联赛轮播台
+http://bobohome.ignorelist.com:20247/migu?id=915512915
+#EXTINF:-1 tvg-name="武术世界" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="体育",武术世界
+http://bobohome.ignorelist.com:20247/migu?id=958475359
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="体育",快乐垂钓
+http://bobohome.ignorelist.com:20247/migu?id=961930263
+#EXTINF:-1 tvg-name="体育休闲频道" group-title="体育",体育休闲频道
+http://bobohome.ignorelist.com:20247/migu?id=626064707
+
+#EXTINF:-1 tvg-name="上视东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%BD%B1%E8%A7%86.png" group-title="电影剧场",上视东方影视
+http://bobohome.ignorelist.com:20247/migu?id=617290047
+#EXTINF:-1 tvg-name="江苏影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%BD%B1%E8%A7%86.png" group-title="电影剧场",江苏影视频道
+http://bobohome.ignorelist.com:20247/migu?id=626064697
+#EXTINF:-1 tvg-name="吉林影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="电影剧场",吉林影视频道
+http://bobohome.ignorelist.com:20247/migu?id=968553184
+#EXTINF:-1 tvg-name="经典香港电影" group-title="电影剧场",经典香港电影
+http://bobohome.ignorelist.com:20247/migu?id=625703337
+#EXTINF:-1 tvg-name="新片放映厅" group-title="电影剧场",新片放映厅
+http://bobohome.ignorelist.com:20247/migu?id=619495952
+#EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="电影剧场",CHC影迷电影
+http://bobohome.ignorelist.com:20247/migu?id=952383261
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="电影剧场",CHC动作电影
+http://bobohome.ignorelist.com:20247/migu?id=644368714
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="电影剧场",CHC家庭影院
+http://bobohome.ignorelist.com:20247/migu?id=644368373
+
+#EXTINF:-1 tvg-name="江苏综艺频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E7%BB%BC%E8%89%BA.png" group-title="综艺",江苏综艺频道
+http://bobohome.ignorelist.com:20247/migu?id=626065193
+#EXTINF:-1 tvg-name="吉林综艺文化频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="综艺",吉林综艺文化频道
+http://bobohome.ignorelist.com:20247/migu?id=968553163
+#EXTINF:-1 tvg-name="最强综艺趴" group-title="综艺",最强综艺趴
+http://xch819.cn:7788/629942228
+
+#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="教育",山东教育卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226701/1.m3u8
+#EXTINF:-1 tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E6%95%99%E8%82%B2%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="教育",江苏教育
+http://bobohome.ignorelist.com:20247/migu?id=628008321
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="教育",山东教育
+http://bobohome.ignorelist.com:20247/migu?id=609154353
+
+#EXTINF:-1 tvg-name="上视新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%8A%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="地方",上视新闻综合
+http://175.24.134.198:1234/651632657
+#EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" group-title="地方",上海第一财经
+http://bobohome.ignorelist.com:20247/migu?id=608780988
+#EXTINF:-1 tvg-name="南京新闻综合频道" group-title="地方",南京新闻综合频道
+http://bobohome.ignorelist.com:20247/migu?id=838109047
+#EXTINF:-1 tvg-name="江苏城市频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%9F%8E%E5%B8%82.png" group-title="地方",江苏城市频道
+http://bobohome.ignorelist.com:20247/migu?id=626064714
+#EXTINF:-1 tvg-name="江苏国际" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%9B%BD%E9%99%85.png" group-title="地方",江苏国际
+http://bobohome.ignorelist.com:20247/migu?id=626064674
+#EXTINF:-1 tvg-name="公共新闻频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%85%AC%E5%85%B1%E6%96%B0%E9%97%BB.png" group-title="地方",公共新闻频道
+http://bobohome.ignorelist.com:20247/migu?id=626064693
+#EXTINF:-1 tvg-name="盐城新闻综合" group-title="地方",盐城新闻综合
+http://bobohome.ignorelist.com:20247/migu?id=639731825
+#EXTINF:-1 tvg-name="淮安新闻综合" group-title="地方",淮安新闻综合
+http://bobohome.ignorelist.com:20247/migu?id=639731826
+#EXTINF:-1 tvg-name="泰州新闻综合" group-title="地方",泰州新闻综合
+http://bobohome.ignorelist.com:20247/migu?id=639731818
+#EXTINF:-1 tvg-name="连云港新闻综合" group-title="地方",连云港新闻综合
+http://bobohome.ignorelist.com:20247/migu?id=639731715
+#EXTINF:-1 tvg-name="宿迁新闻综合" group-title="地方",宿迁新闻综合
+http://bobohome.ignorelist.com:20247/migu?id=639731832
+#EXTINF:-1 tvg-name="徐州新闻综合" group-title="地方",徐州新闻综合
+http://bobohome.ignorelist.com:20247/migu?id=639731747
+#EXTINF:-1 tvg-name="南通新闻综合" group-title="地方",南通新闻综合
+http://bobohome.ignorelist.com:20247/migu?id=955227985
+#EXTINF:-1 tvg-name="宜兴新闻综合" group-title="地方",宜兴新闻综合
+http://bobohome.ignorelist.com:20247/migu?id=955227996
+#EXTINF:-1 tvg-name="溧水新闻综合" group-title="地方",溧水新闻综合
+http://bobohome.ignorelist.com:20247/migu?id=639737327
+#EXTINF:-1 tvg-name="陕西银龄频道" group-title="地方",陕西银龄频道
+http://bobohome.ignorelist.com:20247/migu?id=956909362
+#EXTINF:-1 tvg-name="陕西都市青春频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" group-title="地方",陕西都市青春频道
+http://bobohome.ignorelist.com:20247/migu?id=956909358
+#EXTINF:-1 tvg-name="陕西秦腔频道" group-title="地方",陕西秦腔频道
+http://bobohome.ignorelist.com:20247/migu?id=956909303
+#EXTINF:-1 tvg-name="陕西新闻资讯频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" group-title="地方",陕西新闻资讯频道
+http://bobohome.ignorelist.com:20247/migu?id=956909289
+#EXTINF:-1 tvg-name="镇江新闻综合" group-title="地方",镇江新闻综合
+http://bobohome.ignorelist.com:20247/migu?id=639731783
+#EXTINF:-1 tvg-name="海南广播电视总台新闻频道" group-title="地方",海南广播电视总台新闻频道
+http://bobohome.ignorelist.com:20247/migu?id=962067517
+#EXTINF:-1 tvg-name="海南广播电视总台自贸频道" group-title="地方",海南广播电视总台自贸频道
+http://bobohome.ignorelist.com:20247/migu?id=962045226
+#EXTINF:-1 tvg-name="海南广播电视总台社会与法频道" group-title="地方",海南广播电视总台社会与法频道
+http://bobohome.ignorelist.com:20247/migu?id=962045223
+#EXTINF:-1 tvg-name="海南广播电视总台文旅频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E6%96%87%E6%97%85.png" group-title="地方",海南广播电视总台文旅频道
+http://bobohome.ignorelist.com:20247/migu?id=962067526
+#EXTINF:-1 tvg-name="吉林生活频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="地方",吉林生活频道
+http://bobohome.ignorelist.com:20247/migu?id=968553133
+#EXTINF:-1 tvg-name="吉林乡村频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="地方",吉林乡村频道
+http://bobohome.ignorelist.com:20247/migu?id=968553176
+#EXTINF:-1 tvg-name="吉林都市频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="地方",吉林都市频道
+http://bobohome.ignorelist.com:20247/migu?id=968553190
+#EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%8E%AF%E7%90%83%E6%97%85%E6%B8%B8.png" group-title="地方",环球旅游
+http://bobohome.ignorelist.com:20247/migu?id=958475356
+#EXTINF:-1 tvg-name="梨园频道" group-title="地方",梨园频道
+http://bobohome.ignorelist.com:20247/migu?id=961930369
+#EXTINF:-1 tvg-name="上海新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%8A%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="地方",上海新闻综合
+http://xch819.cn:7788/651632657
+#EXTINF:-1 tvg-name="江阴新闻综合" group-title="地方",江阴新闻综合
+http://xch819.cn:7788/955227979
+#EXTINF:-1 tvg-name="中国天气" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%B0%94.png" group-title="地方",中国天气
+http://xch819.cn:7788/959986621
+#EXTINF:-1 tvg-name="中华特产" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E5%8D%8E%E7%89%B9%E4%BA%A7.png" group-title="地方",中华特产
+http://xch819.cn:7788/959986618
+
+#EXTINF:-1 tvg-name="咪咕4K-1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕4K-1
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226938/1.m3u8
+#EXTINF:-1 tvg-name="咪咕4K-2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕4K-2
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226991/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频1
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226909/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频2
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226912/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频3
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226915/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频4
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226918/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频5" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频5
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226921/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频6
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226923/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频7
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226924/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频8" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频8
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226926/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频9
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226927/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频10" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频10
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226929/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频11
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226932/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频12
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226935/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频13" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频13
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226936/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频14
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226941/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频15
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226944/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频16" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频16
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226947/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频17
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226948/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频18" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频18
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226950/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频19" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频19
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226951/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频20" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频20
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226953/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频21" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频21
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226954/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频22" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频22
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226956/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频23" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频23
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226982/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频24" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频24
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226985/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频25" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频25
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226995/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频26" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频26
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226997/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频27" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频27
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227000/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频28" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频28
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227003/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频29" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频29
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227006/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频30" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频30
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227009/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频31" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频31
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227012/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频32" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频32
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227024/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频33" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频33
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227027/1.m3u8
+#EXTINF:-1 tvg-name="咪咕视频34" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕",咪咕视频34
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227030/1.m3u8
+
+#EXTINF:-1 tvg-name="南京教科频道" group-title="杂项",南京教科频道
+http://bobohome.ignorelist.com:20247/migu?id=838153729
+#EXTINF:-1 tvg-name="南京十八频道" group-title="杂项",南京十八频道
+http://bobohome.ignorelist.com:20247/migu?id=838151753
+#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%A2%E5%AF%8C%E5%A4%A9%E4%B8%8B.png" group-title="杂项",财富天下
+http://bobohome.ignorelist.com:20247/migu?id=956923159
+#EXTINF:-1 tvg-name="和美乡途轮播台" group-title="杂项",和美乡途轮播台
+http://bobohome.ignorelist.com:20247/migu?id=713591450
+#EXTINF:-1 tvg-name="书画频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B9%A6%E7%94%BB.png" group-title="杂项",书画频道
+http://bobohome.ignorelist.com:20247/migu?id=968663920
+
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="其他·备用线路",CCTV1
+http://bobohome.ignorelist.com:20247/migu?id=608807420
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="其他·备用线路",CCTV1
+http://xch819.cn:7788/608807420
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="其他·备用线路",CCTV1
+http://mg.cttv.vip/608807420
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="其他·备用线路",CCTV1
+http://175.24.134.198:1234/608807420
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="其他·备用线路",CCTV1
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="其他·备用线路",CCTV1
+http://222.169.85.8:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="其他·备用线路",CCTV1
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="其他·备用线路",CCTV1
+http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="其他·备用线路",CCTV2
+http://bobohome.ignorelist.com:20247/migu?id=631780532
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="其他·备用线路",CCTV2
+http://xch819.cn:7788/631780532
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="其他·备用线路",CCTV2
+http://mg.cttv.vip/631780532
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="其他·备用线路",CCTV2
+http://175.24.134.198:1234/631780532
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="其他·备用线路",CCTV2
+http://221.226.51.220:50081/newlive/live/hls/2/live.m3u8
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="其他·备用线路",CCTV2
+http://173.208.212.130:8181/720p/cctv2.m3u8
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="其他·备用线路",CCTV2
+http://173.208.212.130:8181/1080p/cctv2.m3u8
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="其他·备用线路",CCTV2
+http://204.12.221.218:8181/3m1080p/cctv2.m3u8
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" group-title="其他·备用线路",CCTV3
+http://bobohome.ignorelist.com:20247/migu?id=624878271
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" group-title="其他·备用线路",CCTV3
+http://xch819.cn:7788/624878271
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" group-title="其他·备用线路",CCTV3
+http://mg.cttv.vip/624878271
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" group-title="其他·备用线路",CCTV3
+http://175.24.134.198:1234/624878271
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" group-title="其他·备用线路",CCTV3
+http://gmxw.7766.org:808/hls/91/index.m3u8
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" group-title="其他·备用线路",CCTV3
+http://74.91.26.218:82/live/cctv3hd.m3u8
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" group-title="其他·备用线路",CCTV3
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" group-title="其他·备用线路",CCTV3
+http://107.150.60.122/live/cctv3hd.m3u8
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="其他·备用线路",CCTV4
+http://bobohome.ignorelist.com:20247/migu?id=631780421
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="其他·备用线路",CCTV4
+http://bobohome.ignorelist.com:20247/migu?id=608807419
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="其他·备用线路",CCTV4
+http://bobohome.ignorelist.com:20247/migu?id=608807416
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="其他·备用线路",CCTV4
+http://xch819.cn:7788/631780421
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="其他·备用线路",CCTV4
+http://xch819.cn:7788/608807419
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="其他·备用线路",CCTV4
+http://xch819.cn:7788/608807416
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="其他·备用线路",CCTV4
+http://mg.cttv.vip/631780421
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="其他·备用线路",CCTV4
+http://mg.cttv.vip/608807419
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" group-title="其他·备用线路",CCTV5
+http://bobohome.ignorelist.com:20247/migu?id=641886683
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" group-title="其他·备用线路",CCTV5
+http://xch819.cn:7788/641886683
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" group-title="其他·备用线路",CCTV5
+http://mg.cttv.vip/641886683
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" group-title="其他·备用线路",CCTV5
+http://175.24.134.198:1234/641886683
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" group-title="其他·备用线路",CCTV5
+http://gmxw.7766.org:808/hls/93/index.m3u8
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" group-title="其他·备用线路",CCTV5
+http://107.150.60.122/live/cctv5hd.m3u8
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" group-title="其他·备用线路",CCTV5
+http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5%2B.png" group-title="其他·备用线路",CCTV5+
+http://bobohome.ignorelist.com:20247/migu?id=641886773
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5%2B.png" group-title="其他·备用线路",CCTV5+
+http://xch819.cn:7788/641886773
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5%2B.png" group-title="其他·备用线路",CCTV5+
+http://mg.cttv.vip/641886773
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5%2B.png" group-title="其他·备用线路",CCTV5+
+http://175.24.134.198:1234/641886773
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5%2B.png" group-title="其他·备用线路",CCTV5+
+http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5%2B.png" group-title="其他·备用线路",CCTV5+
+http://222.169.85.8:9901/tsfile/live/0116_1.m3u8
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="其他·备用线路",CCTV6
+http://bobohome.ignorelist.com:20247/migu?id=624878396
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="其他·备用线路",CCTV6
+http://xch819.cn:7788/624878396
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="其他·备用线路",CCTV6
+http://mg.cttv.vip/624878396
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="其他·备用线路",CCTV6
+http://175.24.134.198:1234/624878396
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="其他·备用线路",CCTV6
+http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="其他·备用线路",CCTV6
+http://198.204.240.250:82/live/cctv6.m3u8
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="其他·备用线路",CCTV6
+http://74.91.26.218:82/live/cctv6hd.m3u8
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="其他·备用线路",CCTV6
+http://198.204.228.26/live/cctv6hd.m3u8
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="其他·备用线路",CCTV7
+http://bobohome.ignorelist.com:20247/migu?id=673168121
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="其他·备用线路",CCTV7
+http://xch819.cn:7788/673168121
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="其他·备用线路",CCTV7
+http://mg.cttv.vip/673168121
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="其他·备用线路",CCTV7
+http://175.24.134.198:1234/673168121
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="其他·备用线路",CCTV7
+http://218.13.139.26:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="其他·备用线路",CCTV7
+http://183.11.239.36:808/hls/25/index.m3u8
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="其他·备用线路",CCTV7
+http://58.56.162.102:4466/newlive/live/hls/8/live.m3u8
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="其他·备用线路",CCTV7
+http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" group-title="其他·备用线路",CCTV8
+http://bobohome.ignorelist.com:20247/migu?id=624878356
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" group-title="其他·备用线路",CCTV8
+http://xch819.cn:7788/624878356
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" group-title="其他·备用线路",CCTV8
+http://mg.cttv.vip/624878356
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" group-title="其他·备用线路",CCTV8
+http://175.24.134.198:1234/624878356
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" group-title="其他·备用线路",CCTV8
+http://183.129.255.66:8480/hls/9/index.m3u8
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" group-title="其他·备用线路",CCTV8
+http://gmxw.7766.org:808/hls/96/index.m3u8
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" group-title="其他·备用线路",CCTV8
+http://112.46.85.60:8009/hls/8/index.m3u8
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" group-title="其他·备用线路",CCTV8
+http://69.30.245.50/live/cctv8.m3u8
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="其他·备用线路",CCTV9
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226651/1.m3u8
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="其他·备用线路",CCTV9
+http://bobohome.ignorelist.com:20247/migu?id=673168140
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="其他·备用线路",CCTV9
+http://xch819.cn:7788/673168140
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="其他·备用线路",CCTV9
+http://mg.cttv.vip/673168140
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="其他·备用线路",CCTV9
+http://175.24.134.198:1234/673168140
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="其他·备用线路",CCTV9
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="其他·备用线路",CCTV9
+http://107.150.60.122/live/cctv9hd.m3u8
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="其他·备用线路",CCTV9
+http://74.91.26.218:82/live/cctv9hd.m3u8
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" group-title="其他·备用线路",CCTV10
+http://bobohome.ignorelist.com:20247/migu?id=624878405
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" group-title="其他·备用线路",CCTV10
+http://xch819.cn:7788/624878405
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" group-title="其他·备用线路",CCTV10
+http://mg.cttv.vip/624878405
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" group-title="其他·备用线路",CCTV10
+http://175.24.134.198:1234/624878405
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" group-title="其他·备用线路",CCTV10
+http://58.56.162.102:4466/newlive/live/hls/11/live.m3u8
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" group-title="其他·备用线路",CCTV10
+http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" group-title="其他·备用线路",CCTV10
+http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="其他·备用线路",CCTV11
+http://bobohome.ignorelist.com:20247/migu?id=667987558
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="其他·备用线路",CCTV11
+http://xch819.cn:7788/667987558
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="其他·备用线路",CCTV11
+http://mg.cttv.vip/667987558
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="其他·备用线路",CCTV11
+http://175.24.134.198:1234/667987558
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="其他·备用线路",CCTV11
+http://74.91.26.218:82/live/cctv11hd.m3u8
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="其他·备用线路",CCTV11
+http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="其他·备用线路",CCTV11
+http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="其他·备用线路",CCTV12
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226723/1.m3u8
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="其他·备用线路",CCTV12
+http://bobohome.ignorelist.com:20247/migu?id=673168185
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="其他·备用线路",CCTV12
+http://xch819.cn:7788/673168185
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="其他·备用线路",CCTV12
+http://mg.cttv.vip/673168185
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="其他·备用线路",CCTV12
+http://175.24.134.198:1234/673168185
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="其他·备用线路",CCTV12
+http://74.91.26.218:82/live/cctv12hd.m3u8
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="其他·备用线路",CCTV12
+http://183.11.239.36:808/hls/30/index.m3u8
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="其他·备用线路",CCTV12
+http://107.150.60.122/live/cctv12hd.m3u8
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="其他·备用线路",CCTV13
+http://bobohome.ignorelist.com:20247/migu?id=608807423
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="其他·备用线路",CCTV13
+http://xch819.cn:7788/608807423
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="其他·备用线路",CCTV13
+http://mg.cttv.vip/608807423
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="其他·备用线路",CCTV13
+http://175.24.134.198:1234/608807423
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="其他·备用线路",CCTV13
+http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="其他·备用线路",CCTV13
+http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="其他·备用线路",CCTV14
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226663/1.m3u8
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="其他·备用线路",CCTV14
+http://bobohome.ignorelist.com:20247/migu?id=624878440
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="其他·备用线路",CCTV14
+http://xch819.cn:7788/624878440
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="其他·备用线路",CCTV14
+http://mg.cttv.vip/624878440
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="其他·备用线路",CCTV14
+http://175.24.134.198:1234/624878440
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="其他·备用线路",CCTV14
+http://198.204.228.26/live/cctv14hd.m3u8
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="其他·备用线路",CCTV14
+http://204.12.221.218:8181/3m1080p/cctv14.m3u8
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="其他·备用线路",CCTV14
+http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="其他·备用线路",CCTV15
+http://bobohome.ignorelist.com:20247/migu?id=673168223
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="其他·备用线路",CCTV15
+http://xch819.cn:7788/673168223
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="其他·备用线路",CCTV15
+http://mg.cttv.vip/673168223
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="其他·备用线路",CCTV15
+http://175.24.134.198:1234/673168223
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="其他·备用线路",CCTV15
+http://gmxw.7766.org:808/hls/102/index.m3u8
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="其他·备用线路",CCTV15
+http://183.11.239.36:808/hls/102/index.m3u8
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="其他·备用线路",CCTV15
+http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="其他·备用线路",CCTV15
+http://74.91.26.218:82/live/cctv15hd.m3u8
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" group-title="其他·备用线路",CCTV16
+http://221.226.51.220:50081/newlive/live/hls/1/live.m3u8
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" group-title="其他·备用线路",CCTV16
+http://gmxw.7766.org:808/hls/169/index.m3u8
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" group-title="其他·备用线路",CCTV16
+http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" group-title="其他·备用线路",CCTV16
+http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="其他·备用线路",CCTV17
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226727/1.m3u8
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="其他·备用线路",CCTV17
+http://bobohome.ignorelist.com:20247/migu?id=673168256
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="其他·备用线路",CCTV17
+http://xch819.cn:7788/673168256
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="其他·备用线路",CCTV17
+http://mg.cttv.vip/673168256
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="其他·备用线路",CCTV17
+http://175.24.134.198:1234/673168256
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="其他·备用线路",CCTV17
+https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="其他·备用线路",CCTV17
+https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="其他·备用线路",CCTV17
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="其他·备用线路",CGTN
+http://bobohome.ignorelist.com:20247/migu?id=609006487
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="其他·备用线路",CGTN
+http://bobohome.ignorelist.com:20247/migu?id=609154345
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="其他·备用线路",CGTN
+http://bobohome.ignorelist.com:20247/migu?id=609006450
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="其他·备用线路",CGTN
+http://bobohome.ignorelist.com:20247/migu?id=609006476
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="其他·备用线路",CGTN
+http://bobohome.ignorelist.com:20247/migu?id=609006446
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="其他·备用线路",CGTN
+http://bobohome.ignorelist.com:20247/migu?id=609017205
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="其他·备用线路",CGTN
+http://xch819.cn:7788/609006487
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="其他·备用线路",CGTN
+http://xch819.cn:7788/609154345
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV1.png" group-title="其他·备用线路",CETV1
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226712/1.m3u8
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV1.png" group-title="其他·备用线路",CETV1
+http://bobohome.ignorelist.com:20247/migu?id=923287154
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV1.png" group-title="其他·备用线路",CETV1
+http://xch819.cn:7788/923287154
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV1.png" group-title="其他·备用线路",CETV1
+http://mg.cttv.vip/923287154
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV1.png" group-title="其他·备用线路",CETV1
+http://175.24.134.198:1234/923287154
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV2.png" group-title="其他·备用线路",CETV2
+http://bobohome.ignorelist.com:20247/migu?id=923287211
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV2.png" group-title="其他·备用线路",CETV2
+http://xch819.cn:7788/923287211
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV2.png" group-title="其他·备用线路",CETV2
+http://mg.cttv.vip/923287211
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV2.png" group-title="其他·备用线路",CETV2
+http://175.24.134.198:1234/923287211
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV4.png" group-title="其他·备用线路",CETV4
+http://bobohome.ignorelist.com:20247/migu?id=923287339
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV4.png" group-title="其他·备用线路",CETV4
+http://xch819.cn:7788/923287339
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV4.png" group-title="其他·备用线路",CETV4
+http://mg.cttv.vip/923287339
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV4.png" group-title="其他·备用线路",CETV4
+http://175.24.134.198:1234/923287339
+#EXTINF:-1 tvg-name="咪咕4K-1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="其他·备用线路",咪咕4K-1
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226989/1.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广东卫视
+http://bobohome.ignorelist.com:20247/migu?id=608831231
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广东卫视
+http://xch819.cn:7788/608831231
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广东卫视
+http://mg.cttv.vip/608831231
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广东卫视
+http://175.24.134.198:1234/608831231
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广东卫视
+http://183.11.239.36:808/hls/80/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广东卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广东卫视
+http://107.150.60.122/live/gdwshd.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广东卫视
+http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",深圳卫视
+http://218.13.139.26:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",深圳卫视
+http://183.11.239.36:808/hls/45/index.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",深圳卫视
+http://107.150.60.122/live/szwshd.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",深圳卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",深圳卫视
+http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",湖南卫视
+http://107.150.60.122/live/hnwshd.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",湖南卫视
+http://74.91.26.218:82/live/hnwshd.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",湖南卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东方卫视
+http://bobohome.ignorelist.com:20247/migu?id=651632648
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东方卫视
+http://xch819.cn:7788/651632648
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东方卫视
+http://mg.cttv.vip/651632648
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东方卫视
+http://175.24.134.198:1234/651632648
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东方卫视
+http://183.11.239.36:808/hls/114/index.m3u8
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东方卫视
+http://58.56.162.102:4466/newlive/live/hls/22/live.m3u8
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东方卫视
+http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东方卫视
+http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",北京卫视
+http://bobohome.ignorelist.com:20247/migu?id=630287636
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",北京卫视
+http://xch819.cn:7788/630287636
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",北京卫视
+http://mg.cttv.vip/630287636
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",北京卫视
+http://175.24.134.198:1234/630287636
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",北京卫视
+https://iptv.catvod.com/catvod.php?id=bjws
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",北京卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",北京卫视
+http://107.150.60.122/live/bjwshd.m3u8
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",北京卫视
+http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",浙江卫视
+http://58.56.162.102:4466/newlive/live/hls/17/live.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",浙江卫视
+http://183.11.239.36:808/hls/37/index.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",浙江卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",浙江卫视
+http://107.150.60.122/live/zjwshd.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",浙江卫视
+http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江苏卫视
+http://bobohome.ignorelist.com:20247/migu?id=623899368
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江苏卫视
+http://xch819.cn:7788/623899368
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江苏卫视
+http://mg.cttv.vip/623899368
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江苏卫视
+http://175.24.134.198:1234/623899368
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江苏卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江苏卫视
+http://107.150.60.122/live/jswshd.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江苏卫视
+http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江苏卫视
+http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江西卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226682/1.m3u8
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江西卫视
+http://bobohome.ignorelist.com:20247/migu?id=783847495
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江西卫视
+http://xch819.cn:7788/783847495
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江西卫视
+http://mg.cttv.vip/783847495
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江西卫视
+http://175.24.134.198:1234/783847495
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江西卫视
+https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",江西卫视
+http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东南卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226675/1.m3u8
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东南卫视
+http://bobohome.ignorelist.com:20247/migu?id=849116810
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东南卫视
+http://xch819.cn:7788/849116810
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东南卫视
+http://mg.cttv.vip/849116810
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东南卫视
+http://175.24.134.198:1234/849116810
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东南卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东南卫视
+http://107.150.60.122/live/dnwshd.m3u8
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",东南卫视
+http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",厦门卫视
+http://183.11.239.36:808/hls/17/index.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",厦门卫视
+http://107.150.60.122/live/xmws.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",厦门卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",厦门卫视
+http://38.75.136.137:98/gslb/dsdqpub/xmws.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广西卫视
+http://183.11.239.36:808/hls/56/index.m3u8
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广西卫视
+http://107.150.60.122/live/gxwshd.m3u8
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",广西卫视
+http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",海南卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226683/1.m3u8
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",海南卫视
+http://bobohome.ignorelist.com:20247/migu?id=947472502
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",海南卫视
+http://xch819.cn:7788/947472502
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",海南卫视
+http://mg.cttv.vip/947472502
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",海南卫视
+http://175.24.134.198:1234/947472502
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",海南卫视
+http://183.11.239.36:808/hls/124/index.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",安徽卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226664/1.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",安徽卫视
+http://218.13.139.26:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",安徽卫视
+http://gmxw.7766.org:808/hls/40/index.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",安徽卫视
+http://183.11.239.36:808/hls/40/index.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",安徽卫视
+http://107.150.60.122/live/ahwshd.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",安徽卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",安徽卫视
+http://204.12.221.218:8181/3m1080p/ahws.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",安徽卫视
+http://198.204.228.26/live/ahwshd.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",四川卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226697/1.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",四川卫视
+http://183.11.239.36:808/hls/50/index.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",四川卫视
+https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",四川卫视
+https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",四川卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",四川卫视
+http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",四川卫视
+http://107.150.60.122/live/scwshd.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",贵州卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226676/1.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",贵州卫视
+http://58.56.162.102:4466/newlive/live/hls/41/live.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",贵州卫视
+https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",贵州卫视
+http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",贵州卫视
+http://204.12.221.218:8181/3m1080p/gzws.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",贵州卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",贵州卫视
+http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",贵州卫视
+http://183.11.239.36:808/hls/49/index.m3u8
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",云南卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",云南卫视
+http://192.151.150.154/live/ynwshd.m3u8
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",云南卫视
+http://107.150.60.122/live/ynwshd.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",重庆卫视
+http://bobohome.ignorelist.com:20247/migu?id=738910914
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",重庆卫视
+http://xch819.cn:7788/738910914
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",重庆卫视
+http://mg.cttv.vip/738910914
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",重庆卫视
+http://175.24.134.198:1234/738910914
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",重庆卫视
+http://58.56.162.102:4466/newlive/live/hls/23/live.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",重庆卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",重庆卫视
+http://107.150.60.122/live/cqwshd.m3u8
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",天津卫视
+https://iptv.catvod.com/catvod.php?id=tjws
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",天津卫视
+http://183.11.239.36:808/hls/42/index.m3u8
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",天津卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",天津卫视
+http://107.150.60.122/live/tjwshd.m3u8
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",天津卫视
+http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",天津卫视
+http://112.46.85.60:8009/hls/44/index.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",湖北卫视
+http://bobohome.ignorelist.com:20247/migu?id=947472496
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",湖北卫视
+http://xch819.cn:7788/947472496
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",湖北卫视
+http://mg.cttv.vip/947472496
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",湖北卫视
+http://175.24.134.198:1234/947472496
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",湖北卫视
+http://218.13.139.26:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",湖北卫视
+http://107.150.60.122/live/hbwshd.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",湖北卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河北卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226665/1.m3u8
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河北卫视
+http://bobohome.ignorelist.com:20247/migu?id=962042070
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河北卫视
+http://xch819.cn:7788/962042070
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河北卫视
+http://mg.cttv.vip/962042070
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河北卫视
+http://175.24.134.198:1234/962042070
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河北卫视
+http://218.13.139.26:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河北卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河北卫视
+http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河南卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226687/1.m3u8
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河南卫视
+http://bobohome.ignorelist.com:20247/migu?id=790187291
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河南卫视
+http://xch819.cn:7788/790187291
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河南卫视
+http://mg.cttv.vip/790187291
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河南卫视
+http://175.24.134.198:1234/790187291
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河南卫视
+http://107.150.60.122/live/hawshd.m3u8
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河南卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",河南卫视
+http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",黑龙江卫视
+http://bobohome.ignorelist.com:20247/migu?id=738906901
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",黑龙江卫视
+http://xch819.cn:7788/738906901
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",黑龙江卫视
+http://mg.cttv.vip/738906901
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",黑龙江卫视
+http://175.24.134.198:1234/738906901
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",黑龙江卫视
+http://107.150.60.122/live/hljwshd.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",黑龙江卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",黑龙江卫视
+http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",辽宁卫视
+http://bobohome.ignorelist.com:20247/migu?id=630291707
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",辽宁卫视
+http://xch819.cn:7788/630291707
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",辽宁卫视
+http://mg.cttv.vip/630291707
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",辽宁卫视
+http://175.24.134.198:1234/630291707
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",辽宁卫视
+https://iptv.catvod.com/catvod.php?id=lnws
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",辽宁卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",辽宁卫视
+http://107.150.60.122/live/lnwshd.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",辽宁卫视
+http://198.204.228.26/live/lnwshd.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",宁夏卫视
+http://bobohome.ignorelist.com:20247/migu?id=738910535
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",宁夏卫视
+http://xch819.cn:7788/738910535
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",宁夏卫视
+http://mg.cttv.vip/738910535
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",宁夏卫视
+http://175.24.134.198:1234/738910535
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",宁夏卫视
+http://58.56.162.102:4466/newlive/live/hls/43/live.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",宁夏卫视
+https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",宁夏卫视
+https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",宁夏卫视
+https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山东卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山东卫视
+http://107.150.60.122/live/sdwshd.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山东卫视
+http://198.204.228.26/live/sdwshd.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山东卫视
+http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山东卫视
+http://183.11.239.36:808/hls/43/index.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",内蒙古卫视
+http://218.13.170.98:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",内蒙古卫视
+http://183.11.239.36:808/hls/60/index.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",内蒙古卫视
+https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",内蒙古卫视
+https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",内蒙古卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",内蒙古卫视
+http://107.150.60.122/live/nmgws.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林卫视
+http://bobohome.ignorelist.com:20247/migu?id=947472500
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林卫视
+http://xch819.cn:7788/947472500
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林卫视
+http://mg.cttv.vip/947472500
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林卫视
+http://175.24.134.198:1234/947472500
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林卫视
+http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林卫视
+http://183.11.239.36:808/hls/10/index.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林卫视
+http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",青海卫视
+http://bobohome.ignorelist.com:20247/migu?id=947472506
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",青海卫视
+http://xch819.cn:7788/947472506
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",青海卫视
+http://mg.cttv.vip/947472506
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",青海卫视
+http://175.24.134.198:1234/947472506
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",青海卫视
+http://107.150.60.122/live/qhws.m3u8
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",青海卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",甘肃卫视
+http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",甘肃卫视
+http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",甘肃卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山西卫视
+http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山西卫视
+https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山西卫视
+https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山西卫视
+http://107.150.60.122/live/sxwshd.m3u8
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山西卫视
+http://204.12.221.218:8181/3m1080p/sxws.m3u8
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",山西卫视
+http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",陕西卫视
+http://bobohome.ignorelist.com:20247/migu?id=738910838
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",陕西卫视
+http://xch819.cn:7788/738910838
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",陕西卫视
+http://mg.cttv.vip/738910838
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",陕西卫视
+http://175.24.134.198:1234/738910838
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",陕西卫视
+http://218.13.139.26:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",陕西卫视
+http://112.46.85.60:8009/hls/17/index.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",陕西卫视
+http://222.71.55.147:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",陕西卫视
+http://58.56.162.102:4466/newlive/live/hls/29/live.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",新疆卫视
+http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",新疆卫视
+http://183.11.239.36:808/hls/65/index.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",新疆卫视
+https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",新疆卫视
+http://107.150.60.122/live/xjws.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",新疆卫视
+http://198.204.228.26/live/xjws.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",新疆卫视
+http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",兵团卫视
+http://bobohome.ignorelist.com:20247/migu?id=956923145
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",兵团卫视
+http://xch819.cn:7788/956923145
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",兵团卫视
+http://mg.cttv.vip/956923145
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",兵团卫视
+http://175.24.134.198:1234/956923145
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",西藏卫视
+http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",西藏卫视
+https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",西藏卫视
+http://107.150.60.122/live/xzws.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",西藏卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",西藏卫视
+http://183.11.239.36:808/hls/64/index.m3u8
+#EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="其他·备用线路",北京纪实科教
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226656/1.m3u8
+#EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="其他·备用线路",北京纪实科教
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226730/1.m3u8
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="其他·备用线路",金鹰纪实
+http://183.11.239.36:808/hls/171/index.m3u8
+#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png" group-title="其他·备用线路",睛彩竞技
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226969/1.m3u8
+#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png" group-title="其他·备用线路",睛彩竞技
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226988/1.m3u8
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E9%9D%92%E5%B0%91.png" group-title="其他·备用线路",睛彩青少
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226930/1.m3u8
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E9%9D%92%E5%B0%91.png" group-title="其他·备用线路",睛彩青少
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226965/1.m3u8
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="其他·备用线路",睛彩篮球
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226966/1.m3u8
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="其他·备用线路",睛彩篮球
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226994/1.m3u8
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E5%B9%BF%E5%9C%BA%E8%88%9E.png" group-title="其他·备用线路",睛彩广场舞
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227036/1.m3u8
+#EXTINF:-1 tvg-name="老故事" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%80%81%E6%95%85%E4%BA%8B.png" group-title="其他·备用线路",老故事
+http://xch819.cn:7788/884121956
+#EXTINF:-1 tvg-name="老故事" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%80%81%E6%95%85%E4%BA%8B.png" group-title="其他·备用线路",老故事
+http://mg.cttv.vip/884121956
+#EXTINF:-1 tvg-name="老故事" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%80%81%E6%95%85%E4%BA%8B.png" group-title="其他·备用线路",老故事
+http://175.24.134.198:1234/884121956
+#EXTINF:-1 tvg-name="发现之旅" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="其他·备用线路",发现之旅
+http://xch819.cn:7788/624878970
+#EXTINF:-1 tvg-name="发现之旅" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="其他·备用线路",发现之旅
+http://mg.cttv.vip/624878970
+#EXTINF:-1 tvg-name="发现之旅" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="其他·备用线路",发现之旅
+http://175.24.134.198:1234/624878970
+#EXTINF:-1 tvg-name="中学生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E5%AD%A6%E7%94%9F.png" group-title="其他·备用线路",中学生
+http://xch819.cn:7788/708869532
+#EXTINF:-1 tvg-name="中学生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E5%AD%A6%E7%94%9F.png" group-title="其他·备用线路",中学生
+http://mg.cttv.vip/708869532
+#EXTINF:-1 tvg-name="中学生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E5%AD%A6%E7%94%9F.png" group-title="其他·备用线路",中学生
+http://175.24.134.198:1234/708869532
+#EXTINF:-1 tvg-name="赛事最经典" group-title="其他·备用线路",赛事最经典
+http://xch819.cn:7788/646596895
+#EXTINF:-1 tvg-name="赛事最经典" group-title="其他·备用线路",赛事最经典
+http://mg.cttv.vip/646596895
+#EXTINF:-1 tvg-name="赛事最经典" group-title="其他·备用线路",赛事最经典
+http://175.24.134.198:1234/646596895
+#EXTINF:-1 tvg-name="体坛名栏汇" group-title="其他·备用线路",体坛名栏汇
+http://xch819.cn:7788/629943305
+#EXTINF:-1 tvg-name="体坛名栏汇" group-title="其他·备用线路",体坛名栏汇
+http://mg.cttv.vip/629943305
+#EXTINF:-1 tvg-name="体坛名栏汇" group-title="其他·备用线路",体坛名栏汇
+http://175.24.134.198:1234/629943305
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="其他·备用线路",四海钓鱼
+http://xch819.cn:7788/637444975
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="其他·备用线路",四海钓鱼
+http://mg.cttv.vip/637444975
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="其他·备用线路",四海钓鱼
+http://175.24.134.198:1234/637444975
+#EXTINF:-1 tvg-name="陕西体育休闲频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="其他·备用线路",陕西体育休闲频道
+http://xch819.cn:7788/956909356
+#EXTINF:-1 tvg-name="陕西体育休闲频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="其他·备用线路",陕西体育休闲频道
+http://mg.cttv.vip/956909356
+#EXTINF:-1 tvg-name="陕西体育休闲频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="其他·备用线路",陕西体育休闲频道
+http://175.24.134.198:1234/956909356
+#EXTINF:-1 tvg-name="24小时城市联赛轮播台" group-title="其他·备用线路",24小时城市联赛轮播台
+http://xch819.cn:7788/915512915
+#EXTINF:-1 tvg-name="24小时城市联赛轮播台" group-title="其他·备用线路",24小时城市联赛轮播台
+http://mg.cttv.vip/915512915
+#EXTINF:-1 tvg-name="24小时城市联赛轮播台" group-title="其他·备用线路",24小时城市联赛轮播台
+http://175.24.134.198:1234/915512915
+#EXTINF:-1 tvg-name="武术世界" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="其他·备用线路",武术世界
+http://xch819.cn:7788/958475359
+#EXTINF:-1 tvg-name="武术世界" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="其他·备用线路",武术世界
+http://mg.cttv.vip/958475359
+#EXTINF:-1 tvg-name="武术世界" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="其他·备用线路",武术世界
+http://175.24.134.198:1234/958475359
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="其他·备用线路",快乐垂钓
+http://xch819.cn:7788/961930263
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="其他·备用线路",快乐垂钓
+http://mg.cttv.vip/961930263
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="其他·备用线路",快乐垂钓
+http://175.24.134.198:1234/961930263
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",大湾区卫视
+http://bobohome.ignorelist.com:20247/migu?id=608917627
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",大湾区卫视
+http://mg.cttv.vip/608917627
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",大湾区卫视
+http://175.24.134.198:1234/608917627
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",大湾区卫视
+http://gmxw.7766.org:808/hls/132/index.m3u8
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",大湾区卫视
+http://198.204.228.26/live/nfws.m3u8
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",大湾区卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",大湾区卫视
+http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",大湾区卫视
+http://107.150.60.122/live/nfws.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",海峡卫视
+http://xch819.cn:7788/849119120
+#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",海峡卫视
+http://mg.cttv.vip/849119120
+#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",海峡卫视
+http://175.24.134.198:1234/849119120
+#EXTINF:-1 tvg-name="中国农林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",中国农林卫视
+http://xch819.cn:7788/956904896
+#EXTINF:-1 tvg-name="中国农林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",中国农林卫视
+http://mg.cttv.vip/956904896
+#EXTINF:-1 tvg-name="中国农林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",中国农林卫视
+http://175.24.134.198:1234/956904896
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",三沙卫视
+http://xch819.cn:7788/961023778
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",三沙卫视
+http://mg.cttv.vip/961023778
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",三沙卫视
+http://175.24.134.198:1234/961023778
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",三沙卫视
+https://iptv.catvod.com/catvod.php?id=ssws
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",三沙卫视
+http://107.150.60.122/live/ssws.m3u8
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",三沙卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",三沙卫视
+http://198.204.228.26/live/ssws.m3u8
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",三沙卫视
+http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="上视东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%BD%B1%E8%A7%86.png" group-title="其他·备用线路",上视东方影视
+http://xch819.cn:7788/617290047
+#EXTINF:-1 tvg-name="上视东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%BD%B1%E8%A7%86.png" group-title="其他·备用线路",上视东方影视
+http://mg.cttv.vip/617290047
+#EXTINF:-1 tvg-name="上视东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%BD%B1%E8%A7%86.png" group-title="其他·备用线路",上视东方影视
+http://175.24.134.198:1234/617290047
+#EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" group-title="其他·备用线路",上海第一财经
+http://xch819.cn:7788/608780988
+#EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" group-title="其他·备用线路",上海第一财经
+http://mg.cttv.vip/608780988
+#EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" group-title="其他·备用线路",上海第一财经
+http://175.24.134.198:1234/608780988
+#EXTINF:-1 tvg-name="南京新闻综合频道" group-title="其他·备用线路",南京新闻综合频道
+http://xch819.cn:7788/838109047
+#EXTINF:-1 tvg-name="南京新闻综合频道" group-title="其他·备用线路",南京新闻综合频道
+http://mg.cttv.vip/838109047
+#EXTINF:-1 tvg-name="南京新闻综合频道" group-title="其他·备用线路",南京新闻综合频道
+http://175.24.134.198:1234/838109047
+#EXTINF:-1 tvg-name="南京教科频道" group-title="其他·备用线路",南京教科频道
+http://xch819.cn:7788/838153729
+#EXTINF:-1 tvg-name="南京教科频道" group-title="其他·备用线路",南京教科频道
+http://mg.cttv.vip/838153729
+#EXTINF:-1 tvg-name="南京教科频道" group-title="其他·备用线路",南京教科频道
+http://175.24.134.198:1234/838153729
+#EXTINF:-1 tvg-name="南京十八频道" group-title="其他·备用线路",南京十八频道
+http://xch819.cn:7788/838151753
+#EXTINF:-1 tvg-name="南京十八频道" group-title="其他·备用线路",南京十八频道
+http://mg.cttv.vip/838151753
+#EXTINF:-1 tvg-name="南京十八频道" group-title="其他·备用线路",南京十八频道
+http://175.24.134.198:1234/838151753
+#EXTINF:-1 tvg-name="体育休闲频道" group-title="其他·备用线路",体育休闲频道
+http://xch819.cn:7788/626064707
+#EXTINF:-1 tvg-name="体育休闲频道" group-title="其他·备用线路",体育休闲频道
+http://mg.cttv.vip/626064707
+#EXTINF:-1 tvg-name="体育休闲频道" group-title="其他·备用线路",体育休闲频道
+http://175.24.134.198:1234/626064707
+#EXTINF:-1 tvg-name="江苏城市频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%9F%8E%E5%B8%82.png" group-title="其他·备用线路",江苏城市频道
+http://xch819.cn:7788/626064714
+#EXTINF:-1 tvg-name="江苏城市频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%9F%8E%E5%B8%82.png" group-title="其他·备用线路",江苏城市频道
+http://mg.cttv.vip/626064714
+#EXTINF:-1 tvg-name="江苏城市频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%9F%8E%E5%B8%82.png" group-title="其他·备用线路",江苏城市频道
+http://175.24.134.198:1234/626064714
+#EXTINF:-1 tvg-name="江苏国际" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%9B%BD%E9%99%85.png" group-title="其他·备用线路",江苏国际
+http://xch819.cn:7788/626064674
+#EXTINF:-1 tvg-name="江苏国际" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%9B%BD%E9%99%85.png" group-title="其他·备用线路",江苏国际
+http://mg.cttv.vip/626064674
+#EXTINF:-1 tvg-name="江苏国际" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%9B%BD%E9%99%85.png" group-title="其他·备用线路",江苏国际
+http://175.24.134.198:1234/626064674
+#EXTINF:-1 tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E6%95%99%E8%82%B2%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="其他·备用线路",江苏教育
+http://xch819.cn:7788/628008321
+#EXTINF:-1 tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E6%95%99%E8%82%B2%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="其他·备用线路",江苏教育
+http://mg.cttv.vip/628008321
+#EXTINF:-1 tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E6%95%99%E8%82%B2%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="其他·备用线路",江苏教育
+http://175.24.134.198:1234/628008321
+#EXTINF:-1 tvg-name="江苏影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%BD%B1%E8%A7%86.png" group-title="其他·备用线路",江苏影视频道
+http://xch819.cn:7788/626064697
+#EXTINF:-1 tvg-name="江苏影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%BD%B1%E8%A7%86.png" group-title="其他·备用线路",江苏影视频道
+http://mg.cttv.vip/626064697
+#EXTINF:-1 tvg-name="江苏影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%BD%B1%E8%A7%86.png" group-title="其他·备用线路",江苏影视频道
+http://175.24.134.198:1234/626064697
+#EXTINF:-1 tvg-name="江苏综艺频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E7%BB%BC%E8%89%BA.png" group-title="其他·备用线路",江苏综艺频道
+http://xch819.cn:7788/626065193
+#EXTINF:-1 tvg-name="江苏综艺频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E7%BB%BC%E8%89%BA.png" group-title="其他·备用线路",江苏综艺频道
+http://mg.cttv.vip/626065193
+#EXTINF:-1 tvg-name="江苏综艺频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E7%BB%BC%E8%89%BA.png" group-title="其他·备用线路",江苏综艺频道
+http://175.24.134.198:1234/626065193
+#EXTINF:-1 tvg-name="公共新闻频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%85%AC%E5%85%B1%E6%96%B0%E9%97%BB.png" group-title="其他·备用线路",公共新闻频道
+http://xch819.cn:7788/626064693
+#EXTINF:-1 tvg-name="公共新闻频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%85%AC%E5%85%B1%E6%96%B0%E9%97%BB.png" group-title="其他·备用线路",公共新闻频道
+http://mg.cttv.vip/626064693
+#EXTINF:-1 tvg-name="公共新闻频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%85%AC%E5%85%B1%E6%96%B0%E9%97%BB.png" group-title="其他·备用线路",公共新闻频道
+http://175.24.134.198:1234/626064693
+#EXTINF:-1 tvg-name="盐城新闻综合" group-title="其他·备用线路",盐城新闻综合
+http://xch819.cn:7788/639731825
+#EXTINF:-1 tvg-name="盐城新闻综合" group-title="其他·备用线路",盐城新闻综合
+http://mg.cttv.vip/639731825
+#EXTINF:-1 tvg-name="盐城新闻综合" group-title="其他·备用线路",盐城新闻综合
+http://175.24.134.198:1234/639731825
+#EXTINF:-1 tvg-name="淮安新闻综合" group-title="其他·备用线路",淮安新闻综合
+http://xch819.cn:7788/639731826
+#EXTINF:-1 tvg-name="淮安新闻综合" group-title="其他·备用线路",淮安新闻综合
+http://mg.cttv.vip/639731826
+#EXTINF:-1 tvg-name="淮安新闻综合" group-title="其他·备用线路",淮安新闻综合
+http://175.24.134.198:1234/639731826
+#EXTINF:-1 tvg-name="泰州新闻综合" group-title="其他·备用线路",泰州新闻综合
+http://xch819.cn:7788/639731818
+#EXTINF:-1 tvg-name="泰州新闻综合" group-title="其他·备用线路",泰州新闻综合
+http://mg.cttv.vip/639731818
+#EXTINF:-1 tvg-name="泰州新闻综合" group-title="其他·备用线路",泰州新闻综合
+http://175.24.134.198:1234/639731818
+#EXTINF:-1 tvg-name="连云港新闻综合" group-title="其他·备用线路",连云港新闻综合
+http://xch819.cn:7788/639731715
+#EXTINF:-1 tvg-name="连云港新闻综合" group-title="其他·备用线路",连云港新闻综合
+http://mg.cttv.vip/639731715
+#EXTINF:-1 tvg-name="连云港新闻综合" group-title="其他·备用线路",连云港新闻综合
+http://175.24.134.198:1234/639731715
+#EXTINF:-1 tvg-name="宿迁新闻综合" group-title="其他·备用线路",宿迁新闻综合
+http://xch819.cn:7788/639731832
+#EXTINF:-1 tvg-name="宿迁新闻综合" group-title="其他·备用线路",宿迁新闻综合
+http://mg.cttv.vip/639731832
+#EXTINF:-1 tvg-name="宿迁新闻综合" group-title="其他·备用线路",宿迁新闻综合
+http://175.24.134.198:1234/639731832
+#EXTINF:-1 tvg-name="徐州新闻综合" group-title="其他·备用线路",徐州新闻综合
+http://xch819.cn:7788/639731747
+#EXTINF:-1 tvg-name="徐州新闻综合" group-title="其他·备用线路",徐州新闻综合
+http://mg.cttv.vip/639731747
+#EXTINF:-1 tvg-name="徐州新闻综合" group-title="其他·备用线路",徐州新闻综合
+http://175.24.134.198:1234/639731747
+#EXTINF:-1 tvg-name="优漫卡通频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="其他·备用线路",优漫卡通频道
+http://xch819.cn:7788/626064703
+#EXTINF:-1 tvg-name="优漫卡通频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="其他·备用线路",优漫卡通频道
+http://mg.cttv.vip/626064703
+#EXTINF:-1 tvg-name="优漫卡通频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="其他·备用线路",优漫卡通频道
+http://175.24.134.198:1234/626064703
+#EXTINF:-1 tvg-name="南通新闻综合" group-title="其他·备用线路",南通新闻综合
+http://xch819.cn:7788/955227985
+#EXTINF:-1 tvg-name="南通新闻综合" group-title="其他·备用线路",南通新闻综合
+http://mg.cttv.vip/955227985
+#EXTINF:-1 tvg-name="南通新闻综合" group-title="其他·备用线路",南通新闻综合
+http://175.24.134.198:1234/955227985
+#EXTINF:-1 tvg-name="宜兴新闻综合" group-title="其他·备用线路",宜兴新闻综合
+http://xch819.cn:7788/955227996
+#EXTINF:-1 tvg-name="宜兴新闻综合" group-title="其他·备用线路",宜兴新闻综合
+http://mg.cttv.vip/955227996
+#EXTINF:-1 tvg-name="宜兴新闻综合" group-title="其他·备用线路",宜兴新闻综合
+http://175.24.134.198:1234/955227996
+#EXTINF:-1 tvg-name="溧水新闻综合" group-title="其他·备用线路",溧水新闻综合
+http://xch819.cn:7788/639737327
+#EXTINF:-1 tvg-name="溧水新闻综合" group-title="其他·备用线路",溧水新闻综合
+http://mg.cttv.vip/639737327
+#EXTINF:-1 tvg-name="溧水新闻综合" group-title="其他·备用线路",溧水新闻综合
+http://175.24.134.198:1234/639737327
+#EXTINF:-1 tvg-name="陕西银龄频道" group-title="其他·备用线路",陕西银龄频道
+http://xch819.cn:7788/956909362
+#EXTINF:-1 tvg-name="陕西银龄频道" group-title="其他·备用线路",陕西银龄频道
+http://mg.cttv.vip/956909362
+#EXTINF:-1 tvg-name="陕西银龄频道" group-title="其他·备用线路",陕西银龄频道
+http://175.24.134.198:1234/956909362
+#EXTINF:-1 tvg-name="陕西都市青春频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" group-title="其他·备用线路",陕西都市青春频道
+http://xch819.cn:7788/956909358
+#EXTINF:-1 tvg-name="陕西都市青春频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" group-title="其他·备用线路",陕西都市青春频道
+http://mg.cttv.vip/956909358
+#EXTINF:-1 tvg-name="陕西都市青春频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" group-title="其他·备用线路",陕西都市青春频道
+http://175.24.134.198:1234/956909358
+#EXTINF:-1 tvg-name="陕西秦腔频道" group-title="其他·备用线路",陕西秦腔频道
+http://xch819.cn:7788/956909303
+#EXTINF:-1 tvg-name="陕西秦腔频道" group-title="其他·备用线路",陕西秦腔频道
+http://mg.cttv.vip/956909303
+#EXTINF:-1 tvg-name="陕西秦腔频道" group-title="其他·备用线路",陕西秦腔频道
+http://175.24.134.198:1234/956909303
+#EXTINF:-1 tvg-name="陕西新闻资讯频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" group-title="其他·备用线路",陕西新闻资讯频道
+http://xch819.cn:7788/956909289
+#EXTINF:-1 tvg-name="陕西新闻资讯频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" group-title="其他·备用线路",陕西新闻资讯频道
+http://mg.cttv.vip/956909289
+#EXTINF:-1 tvg-name="陕西新闻资讯频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" group-title="其他·备用线路",陕西新闻资讯频道
+http://175.24.134.198:1234/956909289
+#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%A2%E5%AF%8C%E5%A4%A9%E4%B8%8B.png" group-title="其他·备用线路",财富天下
+http://xch819.cn:7788/956923159
+#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%A2%E5%AF%8C%E5%A4%A9%E4%B8%8B.png" group-title="其他·备用线路",财富天下
+http://mg.cttv.vip/956923159
+#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%A2%E5%AF%8C%E5%A4%A9%E4%B8%8B.png" group-title="其他·备用线路",财富天下
+http://175.24.134.198:1234/956923159
+#EXTINF:-1 tvg-name="镇江新闻综合" group-title="其他·备用线路",镇江新闻综合
+http://xch819.cn:7788/639731783
+#EXTINF:-1 tvg-name="镇江新闻综合" group-title="其他·备用线路",镇江新闻综合
+http://mg.cttv.vip/639731783
+#EXTINF:-1 tvg-name="镇江新闻综合" group-title="其他·备用线路",镇江新闻综合
+http://175.24.134.198:1234/639731783
+#EXTINF:-1 tvg-name="海南广播电视总台新闻频道" group-title="其他·备用线路",海南广播电视总台新闻频道
+http://xch819.cn:7788/962067517
+#EXTINF:-1 tvg-name="海南广播电视总台新闻频道" group-title="其他·备用线路",海南广播电视总台新闻频道
+http://mg.cttv.vip/962067517
+#EXTINF:-1 tvg-name="海南广播电视总台新闻频道" group-title="其他·备用线路",海南广播电视总台新闻频道
+http://175.24.134.198:1234/962067517
+#EXTINF:-1 tvg-name="海南广播电视总台自贸频道" group-title="其他·备用线路",海南广播电视总台自贸频道
+http://xch819.cn:7788/962045226
+#EXTINF:-1 tvg-name="海南广播电视总台自贸频道" group-title="其他·备用线路",海南广播电视总台自贸频道
+http://mg.cttv.vip/962045226
+#EXTINF:-1 tvg-name="海南广播电视总台自贸频道" group-title="其他·备用线路",海南广播电视总台自贸频道
+http://175.24.134.198:1234/962045226
+#EXTINF:-1 tvg-name="海南广播电视总台社会与法频道" group-title="其他·备用线路",海南广播电视总台社会与法频道
+http://xch819.cn:7788/962045223
+#EXTINF:-1 tvg-name="海南广播电视总台社会与法频道" group-title="其他·备用线路",海南广播电视总台社会与法频道
+http://mg.cttv.vip/962045223
+#EXTINF:-1 tvg-name="海南广播电视总台社会与法频道" group-title="其他·备用线路",海南广播电视总台社会与法频道
+http://175.24.134.198:1234/962045223
+#EXTINF:-1 tvg-name="海南广播电视总台文旅频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E6%96%87%E6%97%85.png" group-title="其他·备用线路",海南广播电视总台文旅频道
+http://xch819.cn:7788/962067526
+#EXTINF:-1 tvg-name="海南广播电视总台文旅频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E6%96%87%E6%97%85.png" group-title="其他·备用线路",海南广播电视总台文旅频道
+http://mg.cttv.vip/962067526
+#EXTINF:-1 tvg-name="海南广播电视总台文旅频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E6%96%87%E6%97%85.png" group-title="其他·备用线路",海南广播电视总台文旅频道
+http://175.24.134.198:1234/962067526
+#EXTINF:-1 tvg-name="海南广播电视总台少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="其他·备用线路",海南广播电视总台少儿频道
+http://xch819.cn:7788/962067523
+#EXTINF:-1 tvg-name="海南广播电视总台少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="其他·备用线路",海南广播电视总台少儿频道
+http://mg.cttv.vip/962067523
+#EXTINF:-1 tvg-name="海南广播电视总台少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="其他·备用线路",海南广播电视总台少儿频道
+http://175.24.134.198:1234/962067523
+#EXTINF:-1 tvg-name="广东珠江频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="其他·备用线路",广东珠江频道
+http://bobohome.ignorelist.com:20247/migu?id=639731952
+#EXTINF:-1 tvg-name="广东珠江频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="其他·备用线路",广东珠江频道
+http://mg.cttv.vip/639731952
+#EXTINF:-1 tvg-name="广东珠江频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="其他·备用线路",广东珠江频道
+http://175.24.134.198:1234/639731952
+#EXTINF:-1 tvg-name="广东珠江频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="其他·备用线路",广东珠江频道
+http://183.11.239.36:808/hls/83/index.m3u8
+#EXTINF:-1 tvg-name="广东珠江频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="其他·备用线路",广东珠江频道
+http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="吉林生活频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林生活频道
+http://175.24.134.198:1234/968553133
+#EXTINF:-1 tvg-name="吉林综艺文化频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林综艺文化频道
+http://175.24.134.198:1234/968553163
+#EXTINF:-1 tvg-name="吉林乡村频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林乡村频道
+http://175.24.134.198:1234/968553176
+#EXTINF:-1 tvg-name="吉林影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林影视频道
+http://175.24.134.198:1234/968553184
+#EXTINF:-1 tvg-name="吉林都市频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",吉林都市频道
+http://175.24.134.198:1234/968553190
+#EXTINF:-1 tvg-name="经典香港电影" group-title="其他·备用线路",经典香港电影
+http://xch819.cn:7788/625703337
+#EXTINF:-1 tvg-name="经典香港电影" group-title="其他·备用线路",经典香港电影
+http://mg.cttv.vip/625703337
+#EXTINF:-1 tvg-name="经典香港电影" group-title="其他·备用线路",经典香港电影
+http://175.24.134.198:1234/625703337
+#EXTINF:-1 tvg-name="新片放映厅" group-title="其他·备用线路",新片放映厅
+http://xch819.cn:7788/619495952
+#EXTINF:-1 tvg-name="新片放映厅" group-title="其他·备用线路",新片放映厅
+http://mg.cttv.vip/619495952
+#EXTINF:-1 tvg-name="新片放映厅" group-title="其他·备用线路",新片放映厅
+http://175.24.134.198:1234/619495952
+#EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="其他·备用线路",CHC影迷电影
+http://xch819.cn:7788/952383261
+#EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="其他·备用线路",CHC影迷电影
+http://mg.cttv.vip/952383261
+#EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="其他·备用线路",CHC影迷电影
+http://175.24.134.198:1234/952383261
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="其他·备用线路",CHC动作电影
+http://xch819.cn:7788/644368714
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="其他·备用线路",CHC动作电影
+http://mg.cttv.vip/644368714
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="其他·备用线路",CHC动作电影
+http://175.24.134.198:1234/644368714
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="其他·备用线路",CHC动作电影
+http://198.204.228.26/live/chcdz.m3u8
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="其他·备用线路",CHC动作电影
+http://107.150.60.122/live/chcdz.m3u8
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="其他·备用线路",CHC动作电影
+http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="其他·备用线路",CHC家庭影院
+http://xch819.cn:7788/644368373
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="其他·备用线路",CHC家庭影院
+http://mg.cttv.vip/644368373
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="其他·备用线路",CHC家庭影院
+http://175.24.134.198:1234/644368373
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="其他·备用线路",CHC家庭影院
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="其他·备用线路",CHC家庭影院
+http://192.151.150.154/live/chcjt.m3u8
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="其他·备用线路",CHC家庭影院
+http://107.150.60.122/live/chcjt.m3u8
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="其他·备用线路",CHC家庭影院
+http://198.204.228.26/live/chcjt.m3u8
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="其他·备用线路",CHC家庭影院
+http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="和美乡途轮播台" group-title="其他·备用线路",和美乡途轮播台
+http://xch819.cn:7788/713591450
+#EXTINF:-1 tvg-name="和美乡途轮播台" group-title="其他·备用线路",和美乡途轮播台
+http://mg.cttv.vip/713591450
+#EXTINF:-1 tvg-name="和美乡途轮播台" group-title="其他·备用线路",和美乡途轮播台
+http://175.24.134.198:1234/713591450
+#EXTINF:-1 tvg-name="南方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8D%97%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",南方影视
+http://xch819.cn:7788/614961829
+#EXTINF:-1 tvg-name="南方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8D%97%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",南方影视
+http://mg.cttv.vip/614961829
+#EXTINF:-1 tvg-name="南方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8D%97%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="其他·备用线路",南方影视
+http://175.24.134.198:1234/614961829
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="其他·备用线路",山东教育
+http://xch819.cn:7788/609154353
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="其他·备用线路",山东教育
+http://mg.cttv.vip/609154353
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="其他·备用线路",山东教育
+http://175.24.134.198:1234/609154353
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="其他·备用线路",山东教育
+http://183.11.239.36:808/hls/72/index.m3u8
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="其他·备用线路",山东教育
+http://dassby.qqff.top:99/live/山东教育卫视/index.m3u8
+#EXTINF:-1 tvg-name="书画频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B9%A6%E7%94%BB.png" group-title="其他·备用线路",书画频道
+http://175.24.134.198:1234/968663920
+#EXTINF:-1 tvg-name="熊猫频道1" group-title="其他·备用线路",熊猫频道1
+http://bobohome.ignorelist.com:20247/migu?id=608933610
+#EXTINF:-1 tvg-name="熊猫频道1" group-title="其他·备用线路",熊猫频道1
+http://xch819.cn:7788/609158151
+#EXTINF:-1 tvg-name="熊猫频道1" group-title="其他·备用线路",熊猫频道1
+http://xch819.cn:7788/608933610
+#EXTINF:-1 tvg-name="熊猫频道1" group-title="其他·备用线路",熊猫频道1
+http://mg.cttv.vip/609158151
+#EXTINF:-1 tvg-name="熊猫频道1" group-title="其他·备用线路",熊猫频道1
+http://mg.cttv.vip/608933610
+#EXTINF:-1 tvg-name="熊猫频道1" group-title="其他·备用线路",熊猫频道1
+http://175.24.134.198:1234/609158151
+#EXTINF:-1 tvg-name="熊猫频道1" group-title="其他·备用线路",熊猫频道1
+http://175.24.134.198:1234/608933610
+#EXTINF:-1 tvg-name="熊猫频道2" group-title="其他·备用线路",熊猫频道2
+http://xch819.cn:7788/608933640
+#EXTINF:-1 tvg-name="熊猫频道2" group-title="其他·备用线路",熊猫频道2
+http://mg.cttv.vip/608933640
+#EXTINF:-1 tvg-name="熊猫频道2" group-title="其他·备用线路",熊猫频道2
+http://175.24.134.198:1234/608933640
+#EXTINF:-1 tvg-name="熊猫频道3" group-title="其他·备用线路",熊猫频道3
+http://xch819.cn:7788/608934619
+#EXTINF:-1 tvg-name="熊猫频道3" group-title="其他·备用线路",熊猫频道3
+http://mg.cttv.vip/608934619
+#EXTINF:-1 tvg-name="熊猫频道3" group-title="其他·备用线路",熊猫频道3
+http://175.24.134.198:1234/608934619
+#EXTINF:-1 tvg-name="熊猫频道4" group-title="其他·备用线路",熊猫频道4
+http://xch819.cn:7788/608934721
+#EXTINF:-1 tvg-name="熊猫频道4" group-title="其他·备用线路",熊猫频道4
+http://mg.cttv.vip/608934721
+#EXTINF:-1 tvg-name="熊猫频道4" group-title="其他·备用线路",熊猫频道4
+http://175.24.134.198:1234/608934721
+#EXTINF:-1 tvg-name="熊猫频道5" group-title="其他·备用线路",熊猫频道5
+http://xch819.cn:7788/608935104
+#EXTINF:-1 tvg-name="熊猫频道5" group-title="其他·备用线路",熊猫频道5
+http://mg.cttv.vip/608935104
+#EXTINF:-1 tvg-name="熊猫频道5" group-title="其他·备用线路",熊猫频道5
+http://175.24.134.198:1234/608935104
+#EXTINF:-1 tvg-name="熊猫频道6" group-title="其他·备用线路",熊猫频道6
+http://xch819.cn:7788/608935797
+#EXTINF:-1 tvg-name="熊猫频道6" group-title="其他·备用线路",熊猫频道6
+http://mg.cttv.vip/608935797
+#EXTINF:-1 tvg-name="熊猫频道6" group-title="其他·备用线路",熊猫频道6
+http://175.24.134.198:1234/608935797
+#EXTINF:-1 tvg-name="熊猫频道7" group-title="其他·备用线路",熊猫频道7
+http://xch819.cn:7788/609169286
+#EXTINF:-1 tvg-name="熊猫频道7" group-title="其他·备用线路",熊猫频道7
+http://mg.cttv.vip/609169286
+#EXTINF:-1 tvg-name="熊猫频道7" group-title="其他·备用线路",熊猫频道7
+http://175.24.134.198:1234/609169286
+#EXTINF:-1 tvg-name="熊猫频道8" group-title="其他·备用线路",熊猫频道8
+http://xch819.cn:7788/609169287
+#EXTINF:-1 tvg-name="熊猫频道8" group-title="其他·备用线路",熊猫频道8
+http://mg.cttv.vip/609169287
+#EXTINF:-1 tvg-name="熊猫频道8" group-title="其他·备用线路",熊猫频道8
+http://175.24.134.198:1234/609169287
+#EXTINF:-1 tvg-name="熊猫频道9" group-title="其他·备用线路",熊猫频道9
+http://xch819.cn:7788/609169226
+#EXTINF:-1 tvg-name="熊猫频道9" group-title="其他·备用线路",熊猫频道9
+http://mg.cttv.vip/609169226
+#EXTINF:-1 tvg-name="熊猫频道9" group-title="其他·备用线路",熊猫频道9
+http://175.24.134.198:1234/609169226
+#EXTINF:-1 tvg-name="熊猫频道10" group-title="其他·备用线路",熊猫频道10
+http://xch819.cn:7788/609169285
+#EXTINF:-1 tvg-name="熊猫频道10" group-title="其他·备用线路",熊猫频道10
+http://mg.cttv.vip/609169285
+#EXTINF:-1 tvg-name="熊猫频道10" group-title="其他·备用线路",熊猫频道10
+http://175.24.134.198:1234/609169285
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="其他·备用线路",嘉佳卡通
+http://xch819.cn:7788/614952364
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="其他·备用线路",嘉佳卡通
+http://mg.cttv.vip/614952364
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="其他·备用线路",嘉佳卡通
+http://175.24.134.198:1234/614952364
+#EXTINF:-1 tvg-name="经典动画大集合" group-title="其他·备用线路",经典动画大集合
+http://xch819.cn:7788/629942219
+#EXTINF:-1 tvg-name="经典动画大集合" group-title="其他·备用线路",经典动画大集合
+http://mg.cttv.vip/629942219
+#EXTINF:-1 tvg-name="经典动画大集合" group-title="其他·备用线路",经典动画大集合
+http://175.24.134.198:1234/629942219
+#EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%8E%AF%E7%90%83%E6%97%85%E6%B8%B8.png" group-title="其他·备用线路",环球旅游
+http://xch819.cn:7788/958475356
+#EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%8E%AF%E7%90%83%E6%97%85%E6%B8%B8.png" group-title="其他·备用线路",环球旅游
+http://mg.cttv.vip/958475356
+#EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%8E%AF%E7%90%83%E6%97%85%E6%B8%B8.png" group-title="其他·备用线路",环球旅游
+http://175.24.134.198:1234/958475356
+#EXTINF:-1 tvg-name="梨园频道" group-title="其他·备用线路",梨园频道
+http://xch819.cn:7788/961930369
+#EXTINF:-1 tvg-name="梨园频道" group-title="其他·备用线路",梨园频道
+http://mg.cttv.vip/961930369
+#EXTINF:-1 tvg-name="梨园频道" group-title="其他·备用线路",梨园频道
+http://175.24.134.198:1234/961930369
+#EXTINF:-1 tvg-name="上海新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%8A%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="其他·备用线路",上海新闻综合
+http://mg.cttv.vip/651632657
+#EXTINF:-1 tvg-name="江阴新闻综合" group-title="其他·备用线路",江阴新闻综合
+http://mg.cttv.vip/955227979
+#EXTINF:-1 tvg-name="中国天气" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%B0%94.png" group-title="其他·备用线路",中国天气
+http://mg.cttv.vip/959986621
+#EXTINF:-1 tvg-name="最强综艺趴" group-title="其他·备用线路",最强综艺趴
+http://mg.cttv.vip/629942228
+#EXTINF:-1 tvg-name="中华特产" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E5%8D%8E%E7%89%B9%E4%BA%A7.png" group-title="其他·备用线路",中华特产
+http://mg.cttv.vip/959986618
+
