@@ -1,6 +1,6 @@
 #EXTM3U
 # 琉璃TV · 全集备用源（上游其余分组原样保留）
-# 生成时间: 2026-11-30 07:24:01
+# 生成时间: 2026-11-30 13:11:19
 
 #EXTINF:-1 tvg-name="街道办GDC/欧阳耀莹-春娇与志明" group-title="抖音K歌",街道办GDC/欧阳耀莹-春娇与志明
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0200f890000bt2sn535j22kbcal83p0&ratio=720p&line=0
@@ -1598,77 +1598,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=888
 http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="RNA" group-title="韩国KR",RNA
 http://5ddfc48289114.streamlock.net/CHsoom/LIVE/playist.m3u8
-
-#EXTINF:-1 tvg-name="水水家猪蹄" group-title="抖音直播",水水家猪蹄
-https://cdn.ttvb.eu.org/douyin/ssjzt777
-#EXTINF:-1 tvg-name="格格睡醒了" group-title="抖音直播",格格睡醒了
-https://cdn.ttvb.eu.org/douyin/42347122605
-#EXTINF:-1 tvg-name="格格睡不醒" group-title="抖音直播",格格睡不醒
-https://cdn.ttvb.eu.org/douyin/41753242146
-#EXTINF:-1 tvg-name="十四小天使" group-title="抖音直播",十四小天使
-https://cdn.ttvb.eu.org/douyin/50055338591
-#EXTINF:-1 tvg-name="小糯米" group-title="抖音直播",小糯米
-https://cdn.ttvb.eu.org/douyin/84904405660
-#EXTINF:-1 tvg-name="晓晓" group-title="抖音直播",晓晓
-https://cdn.ttvb.eu.org/douyin/147258247158d
-#EXTINF:-1 tvg-name="朱朱" group-title="抖音直播",朱朱
-https://cdn.ttvb.eu.org/douyin/36914825720a
-#EXTINF:-1 tvg-name="广东好女人" group-title="抖音直播",广东好女人
-https://cdn.ttvb.eu.org/douyin/69766729938
-#EXTINF:-1 tvg-name="Lumina" group-title="抖音直播",Lumina
-https://cdn.ttvb.eu.org/douyin/86292842871
-#EXTINF:-1 tvg-name="The" group-title="抖音直播",The
-https://cdn.ttvb.eu.org/douyin/91425370684
-#EXTINF:-1 tvg-name="大燕儿" group-title="抖音直播",大燕儿
-https://cdn.ttvb.eu.org/douyin/74005228754
-#EXTINF:-1 tvg-name="央视网" group-title="抖音直播",央视网
-http://cfss.cc/cdn/dy/cctv.com.flv
-#EXTINF:-1 tvg-name="小央视频" group-title="抖音直播",小央视频
-http://cfss.cc/cdn/dy/cctv_video.flv
-#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="抖音直播",CCTV4
-http://cfss.cc/cdn/dy/CCTV4...flv
-#EXTINF:-1 tvg-name="央视网快看" group-title="抖音直播",央视网快看
-http://cfss.cc/cdn/dy/kuaikancctv.flv
-#EXTINF:-1 tvg-name="CCTV远方的家" group-title="抖音直播",CCTV远方的家
-http://cfss.cc/cdn/dy/44931143492.flv
-#EXTINF:-1 tvg-name="央视三农" group-title="抖音直播",央视三农
-http://cfss.cc/cdn/dy/letus17.flv
-#EXTINF:-1 tvg-name="电影频道央影传媒" group-title="抖音直播",电影频道央影传媒
-http://cfss.cc/cdn/dy/cctv6media..flv
-#EXTINF:-1 tvg-name="DV现场" group-title="抖音直播",DV现场
-http://cfss.cc/cdn/dy/gdtvdvxc.flv
-#EXTINF:-1 tvg-name="珠江频道" group-title="抖音直播",珠江频道
-http://cfss.cc/cdn/dy/gdtvzjpd.flv
-#EXTINF:-1 tvg-name="央视网新闻" group-title="抖音直播",央视网新闻
-http://cfss.cc/cdn/dy/1606137427.flv
-#EXTINF:-1 tvg-name="每日经济新闻" group-title="抖音直播",每日经济新闻
-http://cfss.cc/cdn/dy/nbdnews.flv
-#EXTINF:-1 tvg-name="中国交通广播" group-title="抖音直播",中国交通广播
-http://cfss.cc/cdn/dy/CMG_ZGJTGB.flv
-#EXTINF:-1 tvg-name="极目新闻" group-title="抖音直播",极目新闻
-http://cfss.cc/cdn/dy/ctdsbdy.flv
-#EXTINF:-1 tvg-name="延边新闻" group-title="抖音直播",延边新闻
-http://cfss.cc/cdn/dy/YBnews.flv
-#EXTINF:-1 tvg-name="育见新闻" group-title="抖音直播",育见新闻
-http://cfss.cc/cdn/dy/CETVxinwen.flv
-#EXTINF:-1 tvg-name="维度新闻" group-title="抖音直播",维度新闻
-http://cfss.cc/cdn/dy/975107749.flv
-#EXTINF:-1 tvg-name="深圳新闻网" group-title="抖音直播",深圳新闻网
-http://cfss.cc/cdn/dy/1057124186.flv
-#EXTINF:-1 tvg-name="特区新闻广场" group-title="抖音直播",特区新闻广场
-http://cfss.cc/cdn/dy/tqxwgc.flv
-#EXTINF:-1 tvg-name="环球时报" group-title="抖音直播",环球时报
-http://cfss.cc/cdn/dy/HuanQiuShiBao.flv
-#EXTINF:-1 tvg-name="第一财团" group-title="抖音直播",第一财团
-http://cfss.cc/cdn/dy/Diyicaituan.flv
-#EXTINF:-1 tvg-name="央视网财经" group-title="抖音直播",央视网财经
-http://cfss.cc/cdn/dy/nuanxinnengl.flv
-#EXTINF:-1 tvg-name="央视财经" group-title="抖音直播",央视财经
-http://cfss.cc/cdn/dy/yscjxmt.flv
-#EXTINF:-1 tvg-name="财联社" group-title="抖音直播",财联社
-http://cfss.cc/cdn/dy/clscccaijing.flv
-#EXTINF:-1 tvg-name="小强热线浙江教科" group-title="抖音直播",小强热线浙江教科
-http://cfss.cc/cdn/dy/ZTV4.flv
 
 #EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="广东酒店",广东珠江
 http://8.138.7.223/tv/gdzj.m3u8
