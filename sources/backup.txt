@@ -1,6 +1,6 @@
 #EXTM3U
 # 琉璃TV · 全集备用源（上游其余分组原样保留）
-# 生成时间: 2026-12-01 19:56:47
+# 生成时间: 2026-12-02 01:50:05
 
 #EXTINF:-1 tvg-name="街道办GDC/欧阳耀莹-春娇与志明" group-title="抖音K歌",街道办GDC/欧阳耀莹-春娇与志明
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0200f890000bt2sn535j22kbcal83p0&ratio=720p&line=0
@@ -1103,6 +1103,495 @@ https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
 https://hrtv.118138.xyz/hr/6b6Z5Y2O5pel6Z-p.m3u8
 #EXTINF:-1 tvg-name="龙祥时代" group-title="xpt港台",龙祥时代
 https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
+
+#EXTINF:-1 tvg-name="TVB翡翠台 HD" group-title="哈港台",TVB翡翠台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476929.m3u8
+#EXTINF:-1 tvg-name="TVB 星河" group-title="哈港台",TVB 星河
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476993.m3u8
+#EXTINF:-1 tvg-name="TVBJ1 HD" group-title="哈港台",TVBJ1 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709490.m3u8
+#EXTINF:-1 tvg-name="无线新闻台 HD" group-title="哈港台",无线新闻台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
+#EXTINF:-1 tvg-name="天映频道" group-title="哈港台",天映频道
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/636710.m3u8
+#EXTINF:-1 tvg-name="ViUTV HD" group-title="哈港台",ViUTV HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476937.m3u8
+#EXTINF:-1 tvg-name="ViUTV6 HD" group-title="哈港台",ViUTV6 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476939.m3u8
+#EXTINF:-1 tvg-name="亚洲剧台" group-title="哈港台",亚洲剧台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709491.m3u8
+#EXTINF:-1 tvg-name="凤凰资讯台 HD" group-title="哈港台",凤凰资讯台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476958.m3u8
+#EXTINF:-1 tvg-name="凤凰香港台 HD" group-title="哈港台",凤凰香港台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476960.m3u8
+#EXTINF:-1 tvg-name="凤凰中文台 HD" group-title="哈港台",凤凰中文台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8
+#EXTINF:-1 tvg-name="HOY76 HD" group-title="哈港台",HOY76 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709270.m3u8
+#EXTINF:-1 tvg-name="HOY77 HD" group-title="哈港台",HOY77 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/645372.m3u8
+#EXTINF:-1 tvg-name="HOY78 HD" group-title="哈港台",HOY78 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709088.m3u8
+#EXTINF:-1 tvg-name="RTHK31 HD" group-title="哈港台",RTHK31 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708707.m3u8
+#EXTINF:-1 tvg-name="RTHK32 HD" group-title="哈港台",RTHK32 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708708.m3u8
+#EXTINF:-1 tvg-name="TVB1" group-title="哈港台",TVB1
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709426.m3u8
+#EXTINF:-1 tvg-name="澳门资讯" group-title="哈港台",澳门资讯
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708901.m3u8
+#EXTINF:-1 tvg-name="澳视澳门" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%BE%B3%E8%A7%86%E6%BE%B3%E9%97%A8.png" group-title="哈港台",澳视澳门
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708913.m3u8
+#EXTINF:-1 tvg-name="澳门Macau" group-title="哈港台",澳门Macau
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708914.m3u8
+#EXTINF:-1 tvg-name="澳门莲花 HD" group-title="哈港台",澳门莲花 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476223.m3u8
+#EXTINF:-1 tvg-name="澳视葡文" group-title="哈港台",澳视葡文
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709863.m3u8
+#EXTINF:-1 tvg-name="澳门综艺" group-title="哈港台",澳门综艺
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709864.m3u8
+#EXTINF:-1 tvg-name="澳门体育" group-title="哈港台",澳门体育
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709862.m3u8
+#EXTINF:-1 tvg-name="RTHK33" group-title="哈港台",RTHK33
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709494.m3u8
+#EXTINF:-1 tvg-name="RTHK34" group-title="哈港台",RTHK34
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m3u8
+#EXTINF:-1 tvg-name="RTHK35" group-title="哈港台",RTHK35
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477553.m3u8
+#EXTINF:-1 tvg-name="新时代1" group-title="哈港台",新时代1
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709587.m3u8
+#EXTINF:-1 tvg-name="新时代2" group-title="哈港台",新时代2
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709588.m3u8
+#EXTINF:-1 tvg-name="新时代西部" group-title="哈港台",新时代西部
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709589.m3u8
+#EXTINF:-1 tvg-name="SUPER識食" group-title="哈港台",SUPER識食
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709465.m3u8
+#EXTINF:-1 tvg-name="SUPER識嘆" group-title="哈港台",SUPER識嘆
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709466.m3u8
+#EXTINF:-1 tvg-name="SUPER劇場" group-title="哈港台",SUPER劇場
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709468.m3u8
+#EXTINF:-1 tvg-name="ZooMoo" group-title="哈港台",ZooMoo
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709447.m3u8
+#EXTINF:-1 tvg-name="中国电影频道" group-title="哈港台",中国电影频道
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709675.m3u8
+#EXTINF:-1 tvg-name="SUPER FREE" group-title="哈港台",SUPER FREE
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709446.m3u8
+#EXTINF:-1 tvg-name="SUPER煲劇" group-title="哈港台",SUPER煲劇
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709491.m3u8
+#EXTINF:-1 tvg-name="CNN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CNN.png" group-title="哈港台",CNN
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488932.m3u8
+#EXTINF:-1 tvg-name="民視 HD" group-title="哈港台",民視 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476986.m3u8
+#EXTINF:-1 tvg-name="霹靂台灣台 HD" group-title="哈港台",霹靂台灣台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488941.m3u8
+#EXTINF:-1 tvg-name="台視 HD" group-title="哈港台",台視 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476982.m3u8
+#EXTINF:-1 tvg-name="中視 HD" group-title="哈港台",中視 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476983.m3u8
+#EXTINF:-1 tvg-name="大愛 HD" group-title="哈港台",大愛 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477082.m3u8
+#EXTINF:-1 tvg-name="人間衛視 HD" group-title="哈港台",人間衛視 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488957.m3u8
+#EXTINF:-1 tvg-name="華視 HD" group-title="哈港台",華視 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476985.m3u8
+#EXTINF:-1 tvg-name="公共電視 HD" group-title="哈港台",公共電視 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476984.m3u8
+#EXTINF:-1 tvg-name="公視台語台 HD" group-title="哈港台",公視台語台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476235.m3u8
+#EXTINF:-1 tvg-name="Good TV 1台 HD" group-title="哈港台",Good TV 1台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476227.m3u8
+#EXTINF:-1 tvg-name="原住民族電視台 HD" group-title="哈港台",原住民族電視台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476228.m3u8
+#EXTINF:-1 tvg-name="客家電視台 HD" group-title="哈港台",客家電視台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476229.m3u8
+#EXTINF:-1 tvg-name="BBC Earth" group-title="哈港台",BBC Earth
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477040.m3u8
+#EXTINF:-1 tvg-name="DISCOVERY HD" group-title="哈港台",DISCOVERY HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476277.m3u8
+#EXTINF:-1 tvg-name="動物星球 HD" group-title="哈港台",動物星球 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477088.m3u8
+#EXTINF:-1 tvg-name="旅遊生活頻道 HD" group-title="哈港台",旅遊生活頻道 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488939.m3u8
+#EXTINF:-1 tvg-name="CN 卡通頻道 HD" group-title="哈港台",CN 卡通頻道 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476247.m3u8
+#EXTINF:-1 tvg-name="MOMO親子台 HD" group-title="哈港台",MOMO親子台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477060.m3u8
+#EXTINF:-1 tvg-name="東森幼幼台 HD" group-title="哈港台",東森幼幼台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476246.m3u8
+#EXTINF:-1 tvg-name="緯來綜合台 HD" group-title="哈港台",緯來綜合台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477086.m3u8
+#EXTINF:-1 tvg-name="八大第一台 HD" group-title="哈港台",八大第一台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477071.m3u8
+#EXTINF:-1 tvg-name="八大綜合台 HD" group-title="哈港台",八大綜合台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477069.m3u8
+#EXTINF:-1 tvg-name="三立台灣台 HD" group-title="哈港台",三立台灣台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477050.m3u8
+#EXTINF:-1 tvg-name="三立都會台 HD" group-title="哈港台",三立都會台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476232.m3u8
+#EXTINF:-1 tvg-name="東森綜合台 HD" group-title="哈港台",東森綜合台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476987.m3u8
+#EXTINF:-1 tvg-name="超視 HD" group-title="哈港台",超視 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476234.m3u8
+#EXTINF:-1 tvg-name="東森購物2台 HD" group-title="哈港台",東森購物2台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488988.m3u8
+#EXTINF:-1 tvg-name="中天綜合台 HD" group-title="哈港台",中天綜合台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477084.m3u8
+#EXTINF:-1 tvg-name="東風 HD" group-title="哈港台",東風 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709963.m3u8
+#EXTINF:-1 tvg-name="MUCH TV HD" group-title="哈港台",MUCH TV HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709964.m3u8
+#EXTINF:-1 tvg-name="AXN HD" group-title="哈港台",AXN HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476296.m3u8
+#EXTINF:-1 tvg-name="東森戲劇台 HD" group-title="哈港台",東森戲劇台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476994.m3u8
+#EXTINF:-1 tvg-name="八大戲劇台 HD" group-title="哈港台",八大戲劇台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488934.m3u8
+#EXTINF:-1 tvg-name="TVBS 歡樂台 HD" group-title="哈港台",TVBS 歡樂台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477068.m3u8
+#EXTINF:-1 tvg-name="緯來戲劇台 HD" group-title="哈港台",緯來戲劇台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477067.m3u8
+#EXTINF:-1 tvg-name="高點綜合台 HD" group-title="哈港台",高點綜合台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709645.m3u8
+#EXTINF:-1 tvg-name="JET綜合台 HD" group-title="哈港台",JET綜合台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476239.m3u8
+#EXTINF:-1 tvg-name="東森購物3台" group-title="哈港台",東森購物3台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488989.m3u8
+#EXTINF:-1 tvg-name="東森購物1台 HD" group-title="哈港台",東森購物1台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488987.m3u8
+#EXTINF:-1 tvg-name="壹電視新聞台 HD" group-title="哈港台",壹電視新聞台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488993.m3u8
+#EXTINF:-1 tvg-name="年代新聞台 HD" group-title="哈港台",年代新聞台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709037.m3u8
+#EXTINF:-1 tvg-name="東森新聞台 HD" group-title="哈港台",東森新聞台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476998.m3u8
+#EXTINF:-1 tvg-name="華視新聞資訊 HD" group-title="哈港台",華視新聞資訊 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476266.m3u8
+#EXTINF:-1 tvg-name="民視新聞台 HD" group-title="哈港台",民視新聞台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/479210.m3u8
+#EXTINF:-1 tvg-name="三立新聞台 HD" group-title="哈港台",三立新聞台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/492922.m3u8
+#EXTINF:-1 tvg-name="TVBS HD" group-title="哈港台",TVBS HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477042.m3u8
+#EXTINF:-1 tvg-name="東森財經新聞台 HD" group-title="哈港台",東森財經新聞台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477062.m3u8
+#EXTINF:-1 tvg-name="非凡新聞台 HD" group-title="哈港台",非凡新聞台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477083.m3u8
+#EXTINF:-1 tvg-name="CATCHPLAY 電影台" group-title="哈港台",CATCHPLAY 電影台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708881.m3u8
+#EXTINF:-1 tvg-name="東森電影台 HD" group-title="哈港台",東森電影台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476995.m3u8
+#EXTINF:-1 tvg-name="緯來電影台 HD" group-title="哈港台",緯來電影台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477063.m3u8
+#EXTINF:-1 tvg-name="龍祥電影台" group-title="哈港台",龍祥電影台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476979.m3u8
+#EXTINF:-1 tvg-name="HBO HD" group-title="哈港台",HBO HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476278.m3u8
+#EXTINF:-1 tvg-name="東森洋片台 HD" group-title="哈港台",東森洋片台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476997.m3u8
+#EXTINF:-1 tvg-name="中天娛樂台 HD" group-title="哈港台",中天娛樂台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476996.m3u8
+#EXTINF:-1 tvg-name="好萊塢電影台 HD" group-title="哈港台",好萊塢電影台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477065.m3u8
+#EXTINF:-1 tvg-name="amc最愛電影" group-title="哈港台",amc最愛電影
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477058.m3u8
+#EXTINF:-1 tvg-name="CINEMAX" group-title="哈港台",CINEMAX
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476283.m3u8
+#EXTINF:-1 tvg-name="緯來體育台 HD" group-title="哈港台",緯來體育台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477026.m3u8
+#EXTINF:-1 tvg-name="DAZN 1 HD" group-title="哈港台",DAZN 1 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/639643.m3u8
+#EXTINF:-1 tvg-name="DAZN 2 HD" group-title="哈港台",DAZN 2 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476991.m3u8
+#EXTINF:-1 tvg-name="博斯運動一台" group-title="哈港台",博斯運動一台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477034.m3u8
+#EXTINF:-1 tvg-name="國興衛視台 HD" group-title="哈港台",國興衛視台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476971.m3u8
+#EXTINF:-1 tvg-name="寰宇新聞台 HD" group-title="哈港台",寰宇新聞台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476270.m3u8
+#EXTINF:-1 tvg-name="緯來育樂台 HD" group-title="哈港台",緯來育樂台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477081.m3u8
+#EXTINF:-1 tvg-name="三立財經新聞台 HD" group-title="哈港台",三立財經新聞台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488992.m3u8
+#EXTINF:-1 tvg-name="全球財經台" group-title="哈港台",全球財經台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708894.m3u8
+#EXTINF:-1 tvg-name="MTV綜合台 HD" group-title="哈港台",MTV綜合台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708883.m3u8
+#EXTINF:-1 tvg-name="華藏衛視 HD" group-title="哈港台",華藏衛視 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708959.m3u8
+#EXTINF:-1 tvg-name="八大娛樂台" group-title="哈港台",八大娛樂台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477064.m3u8
+#EXTINF:-1 tvg-name="大立電視台 HD" group-title="哈港台",大立電視台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709284.m3u8
+#EXTINF:-1 tvg-name="智林體育台" group-title="哈港台",智林體育台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488984.m3u8
+#EXTINF:-1 tvg-name="幸福空間居家台" group-title="哈港台",幸福空間居家台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488986.m3u8
+#EXTINF:-1 tvg-name="寰宇財經台" group-title="哈港台",寰宇財經台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488994.m3u8
+#EXTINF:-1 tvg-name="台視財經台" group-title="哈港台",台視財經台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476271.m3u8
+#EXTINF:-1 tvg-name="亞洲旅遊台" group-title="哈港台",亞洲旅遊台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476274.m3u8
+#EXTINF:-1 tvg-name="愛爾達體育1台" group-title="哈港台",愛爾達體育1台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477037.m3u8
+#EXTINF:-1 tvg-name="愛爾達體育2台" group-title="哈港台",愛爾達體育2台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477079.m3u8
+#EXTINF:-1 tvg-name="博斯高球二台" group-title="哈港台",博斯高球二台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477073.m3u8
+#EXTINF:-1 tvg-name="博斯無限台" group-title="哈港台",博斯無限台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477603.m3u8
+#EXTINF:-1 tvg-name="博斯運動二台" group-title="哈港台",博斯運動二台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477029.m3u8
+#EXTINF:-1 tvg-name="HBO Signature" group-title="哈港台",HBO Signature
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476634.m3u8
+#EXTINF:-1 tvg-name="HBO Hits" group-title="哈港台",HBO Hits
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
+#EXTINF:-1 tvg-name="DMAX HD" group-title="哈港台",DMAX HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708900.m3u8
+#EXTINF:-1 tvg-name="歷史頻道 HD" group-title="哈港台",歷史頻道 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/525779.m3u8
+#EXTINF:-1 tvg-name="BBC Lifestyle HD" group-title="哈港台",BBC Lifestyle HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476671.m3u8
+#EXTINF:-1 tvg-name="Lifetime HD" group-title="哈港台",Lifetime HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708920.m3u8
+#EXTINF:-1 tvg-name="亞洲美食頻道" group-title="哈港台",亞洲美食頻道
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709072.m3u8
+#EXTINF:-1 tvg-name="EYE TV旅遊台 HD" group-title="哈港台",EYE TV旅遊台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476276.m3u8
+#EXTINF:-1 tvg-name="TV5MONDE STYLE HD 生活時尚" group-title="哈港台",TV5MONDE STYLE HD 生活時尚
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708940.m3u8
+#EXTINF:-1 tvg-name="靖天資訊台 HD" group-title="哈港台",靖天資訊台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476258.m3u8
+#EXTINF:-1 tvg-name="靖天綜合台 HD" group-title="哈港台",靖天綜合台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476259.m3u8
+#EXTINF:-1 tvg-name="靖天育樂台 HD" group-title="哈港台",靖天育樂台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/481789.m3u8
+#EXTINF:-1 tvg-name="Smart 知識 HD" group-title="哈港台",Smart 知識 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708952.m3u8
+#EXTINF:-1 tvg-name="壹電視綜合 HD" group-title="哈港台",壹電視綜合 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709729.m3u8
+#EXTINF:-1 tvg-name="靖天歡樂台" group-title="哈港台",靖天歡樂台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476253.m3u8
+#EXTINF:-1 tvg-name="三立戲劇台 HD" group-title="哈港台",三立戲劇台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476288.m3u8
+#EXTINF:-1 tvg-name="龍華戲劇台 HD" group-title="哈港台",龍華戲劇台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476293.m3u8
+#EXTINF:-1 tvg-name="龍華偶像台 HD" group-title="哈港台",龍華偶像台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708930.m3u8
+#EXTINF:-1 tvg-name="靖天戲劇台 HD" group-title="哈港台",靖天戲劇台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708958.m3u8
+#EXTINF:-1 tvg-name="靖洋戲劇台 HD" group-title="哈港台",靖洋戲劇台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476285.m3u8
+#EXTINF:-1 tvg-name="EYE TV戲劇台 HD" group-title="哈港台",EYE TV戲劇台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476287.m3u8
+#EXTINF:-1 tvg-name="靖天日本台 HD" group-title="哈港台",靖天日本台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476256.m3u8
+#EXTINF:-1 tvg-name="tvN HD" group-title="哈港台",tvN HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708937.m3u8
+#EXTINF:-1 tvg-name="韓國娛樂台KMTV HD" group-title="哈港台",韓國娛樂台KMTV HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708919.m3u8
+#EXTINF:-1 tvg-name="東森購物4台 HD" group-title="哈港台",東森購物4台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/493136.m3u8
+#EXTINF:-1 tvg-name="鏡電視新聞台" group-title="哈港台",鏡電視新聞台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476272.m3u8
+#EXTINF:-1 tvg-name="影迷數位紀實台 HD" group-title="哈港台",影迷數位紀實台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708908.m3u8
+#EXTINF:-1 tvg-name="龍華電影台 HD" group-title="哈港台",龍華電影台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476300.m3u8
+#EXTINF:-1 tvg-name="靖天映畫 HD" group-title="哈港台",靖天映畫 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476302.m3u8
+#EXTINF:-1 tvg-name="靖天電影台 HD" group-title="哈港台",靖天電影台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476290.m3u8
+#EXTINF:-1 tvg-name="龍華洋片 HD" group-title="哈港台",龍華洋片 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477076.m3u8
+#EXTINF:-1 tvg-name="ROCK Action HD" group-title="哈港台",ROCK Action HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708935.m3u8
+#EXTINF:-1 tvg-name="龍華經典台 HD" group-title="哈港台",龍華經典台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476294.m3u8
+#EXTINF:-1 tvg-name="CinemaWorld HD" group-title="哈港台",CinemaWorld HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708895.m3u8
+#EXTINF:-1 tvg-name="壹電視電影台 HD" group-title="哈港台",壹電視電影台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476280.m3u8
+#EXTINF:-1 tvg-name="采昌影劇台 HD" group-title="哈港台",采昌影劇台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708909.m3u8
+#EXTINF:-1 tvg-name="影迷數位電影台 HD" group-title="哈港台",影迷數位電影台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708907.m3u8
+#EXTINF:-1 tvg-name="ELTV生活英語台" group-title="哈港台",ELTV生活英語台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708950.m3u8
+#EXTINF:-1 tvg-name="靖洋卡通台Nice Bingo HD" group-title="哈港台",靖洋卡通台Nice Bingo HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476248.m3u8
+#EXTINF:-1 tvg-name="靖天卡通台 HD" group-title="哈港台",靖天卡通台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476249.m3u8
+#EXTINF:-1 tvg-name="達文西頻道 HD" group-title="哈港台",達文西頻道 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/493134.m3u8
+#EXTINF:-1 tvg-name="古典音樂台 HD" group-title="哈港台",古典音樂台 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709422.m3u8
+#EXTINF:-1 tvg-name="CMusic" group-title="哈港台",CMusic
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708938.m3u8
+#EXTINF:-1 tvg-name="中天亞洲臺" group-title="哈港台",中天亞洲臺
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476241.m3u8
+#EXTINF:-1 tvg-name="八大精彩" group-title="哈港台",八大精彩
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477035.m3u8
+#EXTINF:-1 tvg-name="公視戲劇" group-title="哈港台",公視戲劇
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476298.m3u8
+#EXTINF:-1 tvg-name="民視影劇" group-title="哈港台",民視影劇
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708947.m3u8
+#EXTINF:-1 tvg-name="民視綜藝" group-title="哈港台",民視綜藝
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476242.m3u8
+#EXTINF:-1 tvg-name="生命電視臺" group-title="哈港台",生命電視臺
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709962.m3u8
+#EXTINF:-1 tvg-name="金光布袋戲" group-title="哈港台",金光布袋戲
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708946.m3u8
+#EXTINF:-1 tvg-name="龍華日韓" group-title="哈港台",龍華日韓
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476231.m3u8
+#EXTINF:-1 tvg-name="東森亞洲衛視" group-title="哈港台",東森亞洲衛視
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476264.m3u8
+#EXTINF:-1 tvg-name="中天新聞台" group-title="哈港台",中天新聞台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477695.m3u8
+#EXTINF:-1 tvg-name="Channel 8" group-title="哈港台",Channel 8
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477032.m3u8
+#EXTINF:-1 tvg-name="Suria" group-title="哈港台",Suria
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476316.m3u8
+#EXTINF:-1 tvg-name="HUB 娱家" group-title="哈港台",HUB 娱家
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708709.m3u8
+#EXTINF:-1 tvg-name="ETTV Asia" group-title="哈港台",ETTV Asia
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476264.m3u8
+#EXTINF:-1 tvg-name="Animal planet" group-title="哈港台",Animal planet
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477088.m3u8
+#EXTINF:-1 tvg-name="HISTORY" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/HISTORY.png" group-title="哈港台",HISTORY
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477710.m3u8
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="哈港台",CGTN
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709495.m3u8
+#EXTINF:-1 tvg-name="KBS World HD" group-title="哈港台",KBS World HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605077.m3u8
+#EXTINF:-1 tvg-name="HITS HD" group-title="哈港台",HITS HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709080.m3u8
+#EXTINF:-1 tvg-name="SPOTV" group-title="哈港台",SPOTV
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/482155.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 1" group-title="哈港台",beIN SPORTS 1
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709511.m3u8
+#EXTINF:-1 tvg-name="HubPremier5" group-title="哈港台",HubPremier5
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709521.m3u8
+#EXTINF:-1 tvg-name="HubPremier6" group-title="哈港台",HubPremier6
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709522.m3u8
+#EXTINF:-1 tvg-name="Nick Jr" group-title="哈港台",Nick Jr
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709480.m3u8
+#EXTINF:-1 tvg-name="CCM" group-title="哈港台",CCM
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476310.m3u8
+#EXTINF:-1 tvg-name="Bloomberg" group-title="哈港台",Bloomberg
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/493132.m3u8
+#EXTINF:-1 tvg-name="CNBC" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CNBC.png" group-title="哈港台",CNBC
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709561.m3u8
+#EXTINF:-1 tvg-name="HUBSPORTS1" group-title="哈港台",HUBSPORTS1
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709967.m3u8
+#EXTINF:-1 tvg-name="HUBSPORTS2" group-title="哈港台",HUBSPORTS2
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709973.m3u8
+#EXTINF:-1 tvg-name="TV3 HD" group-title="哈港台",TV3 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476324.m3u8
+#EXTINF:-1 tvg-name="Astro RIA" group-title="哈港台",Astro RIA
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605063.m3u8
+#EXTINF:-1 tvg-name="Astro RANIA" group-title="哈港台",Astro RANIA
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708964.m3u8
+#EXTINF:-1 tvg-name="Al-Hijrah" group-title="哈港台",Al-Hijrah
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605046.m3u8
+#EXTINF:-1 tvg-name="Colors Hindi" group-title="哈港台",Colors Hindi
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708700.m3u8
+#EXTINF:-1 tvg-name="Zee Cinema" group-title="哈港台",Zee Cinema
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709060.m3u8
+#EXTINF:-1 tvg-name="HBO Family" group-title="哈港台",HBO Family
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
+#EXTINF:-1 tvg-name="TV Okey HD" group-title="哈港台",TV Okey HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/486107.m3u8
+#EXTINF:-1 tvg-name="NTV7" group-title="哈港台",NTV7
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476323.m3u8
+#EXTINF:-1 tvg-name="TV9" group-title="哈港台",TV9
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476321.m3u8
+#EXTINF:-1 tvg-name="Astro VAANAVIL" group-title="哈港台",Astro VAANAVIL
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708965.m3u8
+#EXTINF:-1 tvg-name="Astro Vinmeen" group-title="哈港台",Astro Vinmeen
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708966.m3u8
+#EXTINF:-1 tvg-name="Astro Vellithirai" group-title="哈港台",Astro Vellithirai
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709682.m3u8
+#EXTINF:-1 tvg-name="Sun Life" group-title="哈港台",Sun Life
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709058.m3u8
+#EXTINF:-1 tvg-name="SUN MUSIC" group-title="哈港台",SUN MUSIC
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605069.m3u8
+#EXTINF:-1 tvg-name="SunAdithya" group-title="哈港台",SunAdithya
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709053.m3u8
+#EXTINF:-1 tvg-name="ZEE TAMIL" group-title="哈港台",ZEE TAMIL
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708995.m3u8
+#EXTINF:-1 tvg-name="COLORS TAMIL" group-title="哈港台",COLORS TAMIL
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708994.m3u8
+#EXTINF:-1 tvg-name="SUN TV" group-title="哈港台",SUN TV
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709050.m3u8
+#EXTINF:-1 tvg-name="iQIYI HD" group-title="哈港台",iQIYI HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477808.m3u8
+#EXTINF:-1 tvg-name="Astro QJ" group-title="哈港台",Astro QJ
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708989.m3u8
+#EXTINF:-1 tvg-name="CELESTIAL MOVIES" group-title="哈港台",CELESTIAL MOVIES
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/636710.m3u8
+#EXTINF:-1 tvg-name="WAH LAI TOI" group-title="哈港台",WAH LAI TOI
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477797.m3u8
+#EXTINF:-1 tvg-name="HUA HEE DAI欢喜台" group-title="哈港台",HUA HEE DAI欢喜台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477796.m3u8
+#EXTINF:-1 tvg-name="CCTV4中文国际" group-title="哈港台",CCTV4中文国际
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476884.m3u8
+#EXTINF:-1 tvg-name="TV5" group-title="哈港台",TV5
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709595.m3u8
+#EXTINF:-1 tvg-name="k-plus" group-title="哈港台",k-plus
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605079.m3u8
+#EXTINF:-1 tvg-name="astro Boo" group-title="哈港台",astro Boo
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708968.m3u8
+#EXTINF:-1 tvg-name="ROCK X Stream" group-title="哈港台",ROCK X Stream
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709103.m3u8
+#EXTINF:-1 tvg-name="Astro AWANI" group-title="哈港台",Astro AWANI
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708972.m3u8
+#EXTINF:-1 tvg-name="BBC NEWS" group-title="哈港台",BBC NEWS
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709032.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera HD" group-title="哈港台",Al Jazeera HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709095.m3u8
+#EXTINF:-1 tvg-name="SKY NEWS" group-title="哈港台",SKY NEWS
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709106.m3u8
+#EXTINF:-1 tvg-name="ABC AUSTRALIA" group-title="哈港台",ABC AUSTRALIA
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709090.m3u8
+#EXTINF:-1 tvg-name="Astro TUTOR TV" group-title="哈港台",Astro TUTOR TV
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605050.m3u8
+#EXTINF:-1 tvg-name="Sun News" group-title="哈港台",Sun News
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709059.m3u8
+#EXTINF:-1 tvg-name="BBC Cbeebies" group-title="哈港台",BBC Cbeebies
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709102.m3u8
+#EXTINF:-1 tvg-name="Cartoon network" group-title="哈港台",Cartoon network
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605053.m3u8
+#EXTINF:-1 tvg-name="Moonbug Kids" group-title="哈港台",Moonbug Kids
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605087.m3u8
+#EXTINF:-1 tvg-name="CCTV16 奥林匹克" group-title="哈港台",CCTV16 奥林匹克
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709272.m3u8
+#EXTINF:-1 tvg-name="BERNAMA NEWS" group-title="哈港台",BERNAMA NEWS
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708973.m3u8
+#EXTINF:-1 tvg-name="Astro ARENA2" group-title="哈港台",Astro ARENA2
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/489223.m3u8
+#EXTINF:-1 tvg-name="Astro ARENA BOLA" group-title="哈港台",Astro ARENA BOLA
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/489851.m3u8
+#EXTINF:-1 tvg-name="Astro GrandStand" group-title="哈港台",Astro GrandStand
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605093.m3u8
+#EXTINF:-1 tvg-name="Astro Premier League HD" group-title="哈港台",Astro Premier League HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709046.m3u8
+#EXTINF:-1 tvg-name="Astro premier League2 HD" group-title="哈港台",Astro premier League2 HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477792.m3u8
+#EXTINF:-1 tvg-name="Astro Badminton" group-title="哈港台",Astro Badminton
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477793.m3u8
+#EXTINF:-1 tvg-name="AstroSportsPlus HD" group-title="哈港台",AstroSportsPlus HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477795.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 2" group-title="哈港台",beIN SPORTS 2
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709101.m3u8
+#EXTINF:-1 tvg-name="Astro Cricket" group-title="哈港台",Astro Cricket
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476314.m3u8
+#EXTINF:-1 tvg-name="Channel 5" group-title="哈港台",Channel 5
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476325.m3u8
+#EXTINF:-1 tvg-name="Vasantham" group-title="哈港台",Vasantham
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476319.m3u8
+#EXTINF:-1 tvg-name="WWE Network" group-title="哈港台",WWE Network
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/499267.m3u8
 
 #EXTINF:-1 tvg-name="三立新闻" group-title="四季台湾",三立新闻
 https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
