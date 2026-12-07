@@ -1,11 +1,13 @@
 name: keepalive
 
 # 目的：让公开仓库始终有"活动"，避免 60 天无活动被 GitHub 自动停用定时任务。
-# 与 update-sources 完全解耦：只用内置 GITHUB_TOKEN（contents: write），不读任何 secret，
+# 每天检查一次，距上次心跳满 50 天才真正提交（cron 表达不了"每 50 天"，所以用脚本判断）。
+# 每天检查的好处：某天被 GitHub 延迟/丢弃，第二天自动补，不需要连续等 50 天。
+# 与 update-sources 完全解耦：只用内置 GITHUB_TOKEN，不读任何 secret，
 # 因此 deploy key 失效、上游改接口、主 workflow 连红都不会影响它提交。
 on:
   schedule:
-    - cron: "17 3 */14 * *"
+    - cron: "17 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,9 +24,20 @@ jobs:
       - name: 检出仓库
         uses: actions/checkout@v4
 
-      - name: 提交心跳
+      - name: 满 50 天才提交心跳
         run: |
           git pull --rebase origin main
+          LAST=$(grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' .keepalive 2>/dev/null | head -1)
+          if [ -z "$LAST" ]; then
+            DAYS=999
+          else
+            DAYS=$(( ( $(date -u +%s) - $(date -u -d "$LAST" +%s) ) / 86400 ))
+          fi
+          echo "距上次心跳 ${DAYS} 天（阈值 50 天）"
+          if [ "$DAYS" -lt 50 ]; then
+            echo "未到 50 天，本次跳过，不改动仓库"
+            exit 0
+          fi
           echo "alive: $(date -u '+%Y-%m-%d %H:%M UTC')" > .keepalive
           git config user.name "keepalive-bot"
           git config user.email "keepalive-bot@users.noreply.github.com"

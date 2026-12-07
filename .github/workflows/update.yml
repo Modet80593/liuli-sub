@@ -6,12 +6,18 @@ on:
   schedule:
     - cron: "13 */6 * * *"
   workflow_dispatch:
+    inputs:
+      fail_test:
+        description: "临时：填 true 可强制失败，用于验证失败通知"
+        required: false
+        default: "false"
   push:
     branches:
       - main
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   update:
@@ -19,6 +25,12 @@ jobs:
     steps:
       - name: 检出仓库
         uses: actions/checkout@v4
+
+      - name: 临时验证失败通知（正常定时跑不会触发）
+        if: ${{ inputs.fail_test == 'true' }}
+        run: |
+          echo "fail_test=true，故意失败"
+          exit 1
 
       - name: 配置 Python
         uses: actions/setup-python@v5
@@ -59,3 +71,31 @@ jobs:
           else
             echo "订阅内容无变化，无需提交"
           fi
+
+      - name: 失败时开 issue（已有未处理的同类就不重复开）
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create ci-failure --color "d93f0b" --description "workflow 失败自动创建" 2>/dev/null || true
+          OPEN=$(gh issue list --label ci-failure --state open --json number --jq 'length')
+          if [ "$OPEN" -gt 0 ]; then
+            echo "已有 $OPEN 个未处理的失败 issue，跳过本次创建"
+            exit 0
+          fi
+          RUN_URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          BODY=$(printf '定时任务失败，运行日志：%s\n\n常见原因：deploy key 失效、上游接口变更、GitHub 调度丢弃。修好后下一次成功运行会自动关闭本条。' "$RUN_URL")
+          gh issue create \
+            --title "update-sources 失败 $(date -u '+%Y-%m-%d %H:%M UTC')" \
+            --label ci-failure \
+            --body "$BODY"
+
+      - name: 恢复后自动关闭失败 issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NUMS=$(gh issue list --label ci-failure --state open --json number --jq '.[].number')
+          for n in $NUMS; do
+            gh issue close "$n" --comment "本次更新已恢复正常，自动关闭"
+          done
