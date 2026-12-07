@@ -14,6 +14,11 @@ permissions:
   contents: write
   issues: write
 
+# 同一时间只允许一个实例：两个 run 并行生成→同时 push，会在 sources/*.txt 上产生内容冲突
+concurrency:
+  group: update-sources
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -49,12 +54,21 @@ jobs:
               if git pull --rebase origin main && git push; then
                 break
               fi
+              if git status --porcelain | grep -qE "^(UU|AA|DD|AU|UA|DU|UD)"; then
+                # 真的撞上内容冲突：订阅是重新生成的产物，合并没有意义，重生成一遍再推
+                echo "rebase 内容冲突，放弃合并并重新生成"
+                git rebase --abort
+                python3 scripts/build_sources.py
+                git add sources/
+                git commit -q -m "auto update sources $(date -u '+%Y-%m-%d %H:%M UTC')" || true
+              else
+                git rebase --abort 2>/dev/null || true
+              fi
               if [ "$i" = "3" ]; then
                 echo "push 连续 3 次失败，按失败退出（会触发失败通知）"
                 exit 1
               fi
               echo "push 第 $i 次失败，5 秒后重试"
-              git rebase --abort 2>/dev/null || true
               sleep 5
             done
           else
