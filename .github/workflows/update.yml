@@ -6,11 +6,6 @@ on:
   schedule:
     - cron: "13 */6 * * *"
   workflow_dispatch:
-    inputs:
-      fail_test:
-        description: "临时：填 true 可强制失败，用于验证失败通知"
-        required: false
-        default: "false"
   push:
     branches:
       - main
@@ -25,12 +20,6 @@ jobs:
     steps:
       - name: 检出仓库
         uses: actions/checkout@v4
-
-      - name: 临时验证失败通知（正常定时跑不会触发）
-        if: ${{ inputs.fail_test == 'true' }}
-        run: |
-          echo "fail_test=true，故意失败"
-          exit 1
 
       - name: 配置 Python
         uses: actions/setup-python@v5
