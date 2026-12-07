@@ -1,9 +1,10 @@
 name: update-sources
 
 # 每 6 小时自动拉取上游源并重新生成订阅文件；也支持手动触发、推送 main 分支时重建
+# cron 特意避开整点（0 点最挤，GitHub 高峰会延迟甚至丢弃这一次）
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "13 */6 * * *"
   workflow_dispatch:
   push:
     branches:

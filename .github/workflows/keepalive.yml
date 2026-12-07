@@ -1,0 +1,34 @@
+name: keepalive
+
+# 目的：让公开仓库始终有"活动"，避免 60 天无活动被 GitHub 自动停用定时任务。
+# 与 update-sources 完全解耦：只用内置 GITHUB_TOKEN（contents: write），不读任何 secret，
+# 因此 deploy key 失效、上游改接口、主 workflow 连红都不会影响它提交。
+on:
+  schedule:
+    - cron: "17 3 */14 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 提交心跳
+        run: |
+          git pull --rebase origin main
+          echo "alive: $(date -u '+%Y-%m-%d %H:%M UTC')" > .keepalive
+          git config user.name "keepalive-bot"
+          git config user.email "keepalive-bot@users.noreply.github.com"
+          git add .keepalive
+          # [skip ci]：避免这次提交把 update-sources 也触发一遍（它监听 push main）
+          git commit -m "keepalive [skip ci] $(date -u '+%Y-%m-%d')" || exit 0
+          git push
