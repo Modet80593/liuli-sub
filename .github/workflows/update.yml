@@ -42,7 +42,20 @@ jobs:
           git add sources/
           if ! git diff --staged --quiet; then
             git commit -m "auto update sources $(date -u '+%Y-%m-%d %H:%M UTC')"
-            git push
+            # 推送前先 rebase 并重试：本 job 从 checkout 到 push 要跑 10 分钟，
+            # 期间若别的 workflow（例如 keepalive）也推了 main，直接 push 会 non-fast-forward 失败
+            for i in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                break
+              fi
+              if [ "$i" = "3" ]; then
+                echo "push 连续 3 次失败，按失败退出（会触发失败通知）"
+                exit 1
+              fi
+              echo "push 第 $i 次失败，5 秒后重试"
+              git rebase --abort 2>/dev/null || true
+              sleep 5
+            done
           else
             echo "订阅内容无变化，无需提交"
           fi
