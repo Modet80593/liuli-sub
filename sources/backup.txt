@@ -1,6 +1,6 @@
 #EXTM3U
 # 琉璃TV · 全集备用源（上游其余分组原样保留）
-# 生成时间: 2026-12-08 13:40:26
+# 生成时间: 2026-12-08 19:26:36
 
 #EXTINF:-1 tvg-name="街道办GDC/欧阳耀莹-春娇与志明" group-title="抖音K歌",街道办GDC/欧阳耀莹-春娇与志明
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0200f890000bt2sn535j22kbcal83p0&ratio=720p&line=0
@@ -21,13 +21,19 @@ https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0d00fg10000ciro1jbc77u72t4q
 #EXTINF:-1 tvg-name="陈冠希-战争" group-title="抖音K歌",陈冠希-战争
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fg10000ch5hv2jc77udla7jom10&ratio=720p&line=0
 #EXTINF:-1 tvg-name="蔡依林-日不落" group-title="抖音K歌",蔡依林-日不落
-https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0d00fg10000ch00eijc77u0akslavig&ratio=720p&line=0
+https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fc40000c0tgcn3ek50hg06uht0g&ratio=720p&line=0
 #EXTINF:-1 tvg-name="蔡依林/陶喆-今天你要嫁给我" group-title="抖音K歌",蔡依林/陶喆-今天你要嫁给我
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fg10000cj0h9mrc77ubbgnamamg&ratio=720p&line=0
 #EXTINF:-1 tvg-name="钟嘉欣-我结婚了" group-title="抖音K歌",钟嘉欣-我结婚了
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fg10000c2utibbc77u7pgisaep0&ratio=720p&line=0
 #EXTINF:-1 tvg-name="韩安旭-多幸运" group-title="抖音K歌",韩安旭-多幸运
 https://www.iesdouyin.com/aweme/v1/playwm/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0300fg10000d0m9etvog65nglhodq2g
+#EXTINF:-1 tvg-name="买辣椒不用卷-起风了" group-title="抖音K歌",买辣椒不用卷-起风了
+https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fg10000c4mp1vbc77u4qhval04g&ratio=720p&line=0
+#EXTINF:-1 tvg-name="胡夏-那些年" group-title="抖音K歌",胡夏-那些年
+https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fg10000c5ahqs3c77ufpbv18ko0&ratio=720p&line=0
+#EXTINF:-1 tvg-name="田馥甄-小幸运" group-title="抖音K歌",田馥甄-小幸运
+https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0200fg10000cjagokrc77uemk193fn0&ratio=720p&line=0
 #EXTINF:-1 tvg-name="卫兰/24味-Wonderlanad" group-title="抖音K歌",卫兰/24味-Wonderlanad
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0d00fg10000ce1gm2jc77u9vqku0lk0&ratio=720p&line=0
 #EXTINF:-1 tvg-name="卫兰-大哥" group-title="抖音K歌",卫兰-大哥
@@ -170,6 +176,8 @@ https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300f4a0000bt4chkq5lp9jpvrs
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fg10000c3r9krjc77u4v5e0hcig&ratio=720p&line=0
 #EXTINF:-1 tvg-name="梁咏琪/李荣浩-紫荆花盛开" group-title="抖音K歌",梁咏琪/李荣浩-紫荆花盛开
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0d00fg10000cs9se97og65n0tue68vg&ratio=720p&line=0
+#EXTINF:-1 tvg-name="李荣浩-年少有为" group-title="抖音K歌",李荣浩-年少有为
+https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fg10000c4mp5ijc77u2ageljjcg&ratio=720p&line=0
 #EXTINF:-1 tvg-name="容祖儿-心淡" group-title="抖音K歌",容祖儿-心淡
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0200fg10000cep4bprc77u0o4umqlt0&ratio=720p&line=0
 #EXTINF:-1 tvg-name="容祖儿-习惯失恋" group-title="抖音K歌",容祖儿-习惯失恋
