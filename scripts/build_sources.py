@@ -665,8 +665,16 @@ def build_subscription(sub_cfg, groups, spare_rows=None, spare_cap=8, priority=N
     lines.append("# 规则: 分类列表每台一条主线路，其余线路见最底部备用线路分组")
     lines.append("")
 
+    # 订阅级剔除：按 exclude_names 把整台（主线路 + 备用线路）一起拿掉
+    excluded = {canon(n) for n in sub_cfg.get("exclude_names", [])}
+    if excluded:
+        for k in list(book.entries):
+            if k in excluded:
+                book.entries.pop(k, None)
+        primary_keys = [k for k in primary_keys if k not in excluded]
+
     # 主列表：内网主线路优先，备用分组独有的频道排在后面
-    ordered_keys = primary_keys + [k for k in book.order if k not in primary_keys]
+    ordered_keys = primary_keys + [k for k in book.order if k not in primary_keys and k in book.entries]
     main_rows = [(book.entries[k]["name"], book.entries[k]["urls"][0],
                   book.entries[k]["logo"])
                  for k in ordered_keys]

@@ -67,6 +67,10 @@
     "unicom.txt": {
       "title": "广东联通内网",
       "prefer_hd_internal": true,
+      "exclude_names": ["河源生活", "广东影视"],
+      "line_priority": {
+        "广东经济科教": ["3221225723"]
+      },
       "groups": [
         {
           "source_groups": [
