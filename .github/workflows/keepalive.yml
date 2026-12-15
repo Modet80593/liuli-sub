@@ -45,3 +45,24 @@ jobs:
           # [skip ci]：避免这次提交把 update-sources 也触发一遍（它监听 push main）
           git commit -m "keepalive [skip ci] $(date -u '+%Y-%m-%d')" || exit 0
           git push
+
+      - name: 产物过期检查（构建静默停更就开 issue）
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # 构建每 6 小时一次，产物提交会刷新 main 的最新提交时间；
+          # 若最新提交超过 14 小时（漏跑两次以上），说明构建没在跑（例如 LIULI_SRC_TOKEN 失效）
+          LAST=$(git log -1 --format=%ct)
+          AGE=$(( ($(date -u +%s) - LAST) / 3600 ))
+          echo "产物主分支最新提交：${AGE} 小时前"
+          if [ "$AGE" -lt 14 ]; then
+            exit 0
+          fi
+          gh label create ci-stale --color "fbca04" --description "产物超过 14 小时未更新" 2>/dev/null || true
+          OPEN=$(gh issue list --label ci-stale --state open --json number --jq 'length')
+          if [ "$OPEN" -gt 0 ]; then
+            echo "已有未处理的产物过期 issue，跳过"
+            exit 0
+          fi
+          gh issue create --title "产物超过 ${AGE} 小时未更新 $(date -u '+%Y-%m-%d %H:%M UTC')" --label ci-stale \
+            --body "update-sources 可能没在跑。先看 Actions 最近一次运行；常见原因：LIULI_SRC_TOKEN 失效、Actions 被停用（60 天无活动）、上游接口变更。"
