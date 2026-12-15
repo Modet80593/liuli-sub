@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+seed/extra_tv.dat
+seed/extra_verified.json

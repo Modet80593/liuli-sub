@@ -1,0 +1,132 @@
+name: update-sources
+
+# 构建跑在公开仓库（Actions 分钟不限量），配方（种子 / 脚本 / 配置）放在私有仓库 liuli-src，
+# 用 LIULI_SRC_TOKEN 检出；本仓库只保留产物：sources/*.dat、logo_index.txt、logos/。
+on:
+  schedule:
+    - cron: "13 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update-sources
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出公开仓库（产物）
+        uses: actions/checkout@v4
+
+      - name: 检出私有配方仓库
+        uses: actions/checkout@v4
+        with:
+          repository: Modet80593/liuli-src
+          token: ${{ secrets.LIULI_SRC_TOKEN }}
+          path: src
+
+      - name: 配置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 装 Pillow 与中文字体（构建期生成文字台标用）
+        run: |
+          python3 -m pip install --quiet --disable-pip-version-check pillow
+          if [ ! -f /usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
+          fi
+
+      - name: 确保 ffprobe 可用（备用池验活用）
+        run: |
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffprobe -version | head -1
+
+      - name: 拉取上游并生成订阅（脚本以 src 为根）
+        env:
+          SRC_MASK: ${{ secrets.SRC_MASK }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 src/scripts/build_sources.py
+
+      - name: 回写配方的台标清单变化
+        run: |
+          cd src
+          git config user.name "liuli-sub-bot"
+          git config user.email "liuli-sub-bot@users.noreply.github.com"
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -q -m "seed: 台标清单刷新 $(date -u '+%Y-%m-%d %H:%M UTC')"
+            for i in 1 2 3; do
+              if git push; then break; fi
+              sleep 5
+            done
+          else
+            echo "配方无变化"
+          fi
+
+      - name: 把产物搬回公开仓库
+        run: |
+          mkdir -p sources logos/gen
+          cp -a src/sources/. sources/
+          cp -f src/logo_index.txt logo_index.txt
+          if [ -d src/logos/gen ]; then cp -a src/logos/gen/. logos/gen/; fi
+          ls -l sources logo_index.txt | head -10
+
+      - name: 提交更新后的产物
+        run: |
+          git config user.name "liuli-sub-bot"
+          git config user.email "liuli-sub-bot@users.noreply.github.com"
+          git add sources/ logo_index.txt logos/
+          if ! git diff --staged --quiet; then
+            git commit -m "auto update sources $(date -u '+%Y-%m-%d %H:%M UTC')"
+            for i in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                break
+              fi
+              git rebase --abort 2>/dev/null || true
+              if [ "$i" = "3" ]; then
+                echo "push 连续 3 次失败，按失败退出"
+                exit 1
+              fi
+              sleep 5
+            done
+          else
+            echo "订阅内容无变化，无需提交"
+          fi
+
+      - name: 失败时开 issue（已有未处理的同类就不重复开）
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create ci-failure --color "d93f0b" --description "workflow 失败自动创建" 2>/dev/null || true
+          OPEN=$(gh issue list --label ci-failure --state open --json number --jq 'length')
+          if [ "$OPEN" -gt 0 ]; then
+            echo "已有 $OPEN 个未处理的失败 issue，跳过本次创建"
+            exit 0
+          fi
+          RUN_URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          BODY=$(printf '定时任务失败，运行日志：%s\n\n常见原因：LIULI_SRC_TOKEN 失效、上游接口变更、GitHub 调度丢弃。修好后下一次成功运行会自动关闭本条。' "$RUN_URL")
+          gh issue create \
+            --title "update-sources 失败 $(date -u '+%Y-%m-%d %H:%M UTC')" \
+            --label ci-failure \
+            --body "$BODY"
+
+      - name: 恢复后自动关闭失败 issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NUMS=$(gh issue list --label ci-failure --state open --json number --jq '.[].number')
+          for n in $NUMS; do
+            gh issue close "$n" --comment "本次更新已恢复正常，自动关闭"
+          done
