@@ -20,6 +20,7 @@ concurrency:
 
 jobs:
   update:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: 检出公开仓库（产物）
@@ -89,7 +90,8 @@ jobs:
           if ! git diff --staged --quiet; then
             git commit -m "auto update sources $(date -u '+%Y-%m-%d %H:%M UTC')"
             for i in 1 2 3; do
-              if git pull --rebase origin main && git push; then
+              # 产物是二进制，冲突时保留本次生成的结果
+              if git pull --rebase -X theirs origin main && git push; then
                 break
               fi
               git rebase --abort 2>/dev/null || true
