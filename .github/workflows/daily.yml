@@ -1,0 +1,61 @@
+name: daily-sources
+
+# 每天一次：抓第三方整理站 → 归一化快照 → 对现有频道候选线验活测速
+# 只写私有仓 liuli-src（seed/daily/*.txt、seed/speed.json、seed/whitelist.txt），不碰产物
+on:
+  schedule:
+    - cron: "10 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-sources
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出产物仓
+        uses: actions/checkout@v4
+
+      - name: 检出配方仓（私有）
+        uses: actions/checkout@v4
+        with:
+          repository: Modet80593/liuli-src
+          token: ${{ secrets.LIULI_SRC_TOKEN }}
+          path: src
+
+      - name: 抓取 + 归一化
+        run: python3 src/scripts/fetch_daily.py
+
+      - name: 验活测速
+        env:
+          PROBE_WORKERS: "8"
+        run: python3 src/scripts/probe_daily.py
+
+      - name: 回写配方仓
+        run: |
+          cd src
+          git config user.name "liuli-sub-bot"
+          git config user.email "liuli-sub-bot@users.noreply.github.com"
+          git add seed/daily seed/speed.json seed/whitelist.txt 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "无变化"
+            exit 0
+          fi
+          git commit -m "daily sources $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git push
+
+      - name: 失败时开 issue
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = 'daily-sources 失败';
+            const { data } = await github.rest.issues.listForRepo({owner: context.repo.owner, repo: context.repo.repo, state: 'open', labels: 'ci-failure'});
+            if (data.some(i => i.title === title)) return;
+            await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo, title, labels: ['ci-failure'], body: `run: ${context.runId}`});
