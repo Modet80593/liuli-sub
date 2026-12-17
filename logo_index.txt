@@ -1,4 +1,4 @@
-#ver 1797485184
+#ver 1797487297
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
 4K电影	https://raw.githubusercontent.com/fanmingming/live/main/tv/4K%E7%94%B5%E5%BD%B1.png
@@ -734,6 +734,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 新疆少儿	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E5%B0%91%E5%84%BF.png
 新疆汉语经济	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E6%B1%89%E8%AF%AD%E7%BB%8F%E6%B5%8E.png
 新疆汉语综艺	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E6%B1%89%E8%AF%AD%E7%BB%BC%E8%89%BA.png
+新纪实	http://115.190.105.236/logo/看东方.png
 新视觉	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E8%A7%86%E8%A7%89.png
 无线新闻台	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB%E5%8F%B0.png
 无线财经台	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%97%A0%E7%BA%BF%E8%B4%A2%E7%BB%8F%E5%8F%B0.png
@@ -753,6 +754,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 梧州公共	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%A2%A7%E5%B7%9E%E5%85%AC%E5%85%B1.png
 梧州教育生活	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%A2%A7%E5%B7%9E%E6%95%99%E8%82%B2%E7%94%9F%E6%B4%BB.png
 梧州新闻综合	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%A2%A7%E5%B7%9E%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png
+梨园	http://115.190.105.236/logo/梨园.png
 梨园频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/7fe8fa854e58.png
 欢笑剧场	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%AC%A2%E7%AC%91%E5%89%A7%E5%9C%BA.png
 欢笑剧场4K	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%AC%A2%E7%AC%91%E5%89%A7%E5%9C%BA4K.png
@@ -834,7 +836,9 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 海南广播电视总台社会与法频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/5e496472b01d.png
 海南广播电视总台自贸频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/56a910b7a297.png
 海南文旅	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E6%96%87%E6%97%85.png
+海南新闻	http://115.190.105.236/logo/海南新闻.png
 海南经济	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%8D%97%E7%BB%8F%E6%B5%8E.png
+海南自贸	http://115.190.105.236/logo/海南自贸.png
 海峡卫视	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png
 海豚综合	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E8%B1%9A%E7%BB%BC%E5%90%88.png
 淮安新闻综合	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/6553541107d9.png
@@ -1054,6 +1058,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 香港国际财经台	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%A6%99%E6%B8%AF%E5%9B%BD%E9%99%85%E8%B4%A2%E7%BB%8F%E5%8F%B0.png
 高尔夫网球	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png
 魅力足球	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png
+魔都眼	http://115.190.105.236/logo/魔都眼.png
 黑糖音乐秀	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/cef50a46e966.png
 黑莓动画	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E8%8E%93%E5%8A%A8%E7%94%BB.png
 黑莓电影	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E8%8E%93%E7%94%B5%E5%BD%B1.png
