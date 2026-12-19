@@ -1,4 +1,4 @@
-#ver 1797688799
+#ver 1797706888
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
 4K电影	https://raw.githubusercontent.com/fanmingming/live/main/tv/4K%E7%94%B5%E5%BD%B1.png
