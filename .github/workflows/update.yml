@@ -52,6 +52,20 @@ jobs:
           fi
           ffprobe -version | head -1
 
+      # 公告/打赏占位页体检：抽一帧 + 中文 OCR，命中就写进 seed/notice_block.txt，
+      # 紧接着的 build_sources 会把它剔掉。--only-new 靠 seed/notice_checked.txt 记住查过的线，
+      # 每轮只处理新线；-n 400 是给首次全量分批，慢慢覆盖完，不占满 CI 时间。
+      - name: 公告页体检（只查新线）
+        run: |
+          if [ ! -f src/seed/speed.json ]; then
+            echo "没有 speed.json，跳过"; exit 0
+          fi
+          if ! command -v tesseract >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-chi-sim
+          fi
+          python3 src/scripts/detect_notice.py --only-new --append-block -n 400 -w 8 || true
+
       - name: 拉取上游并生成订阅（脚本以 src 为根）
         env:
           SRC_MASK: ${{ secrets.SRC_MASK }}
