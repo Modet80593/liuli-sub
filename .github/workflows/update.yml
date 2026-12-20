@@ -4,9 +4,10 @@ name: update-sources
 # 用 LIULI_SRC_TOKEN 检出；本仓库只保留产物：sources/*.dat、logo_index.txt、logos/。
 on:
   schedule:
-    # 主路径已改为手机测速后推空提交即时触发，定时只做兜底（手机没跑时）。
-    # 每 3 小时一次，一天 8 次；加两次即时触发共约 10 次/天。
-    - cron: "13 */3 * * *"
+    # 原先每 6 小时一次（13 */6 * * *），手机 16:30 测完要干等到 20:13 才重建。
+    # 改成每小时一次：App 拿到新源的延迟从最多 6 小时降到最多 1 小时。
+    # 公开仓库 Actions 不计费分钟数，跑一次约 8 分钟，成本可忽略。
+    - cron: "13 * * * *"
   workflow_dispatch:
   push:
     branches:
