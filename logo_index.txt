@@ -1,4 +1,4 @@
-#ver 1797861476
+#ver 1797862114
 2026-08-27 14:06:22	https://www.xn--rgv465a.top/tvlogo/CCTV-1.png
 4K电影	https://raw.githubusercontent.com/fanmingming/live/main/tv/4K%E7%94%B5%E5%BD%B1.png
 AMC	https://raw.githubusercontent.com/fanmingming/live/main/tv/AMC.png
