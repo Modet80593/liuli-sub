@@ -1,4 +1,4 @@
-#ver 1797963330
+#ver 1797967187
 2026-08-27 14:06:22	https://www.xn--rgv465a.top/tvlogo/CCTV-1.png
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
