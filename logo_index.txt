@@ -1,4 +1,4 @@
-#ver 1797993887
+#ver 1797995298
 2026-08-27 14:06:22	https://www.xn--rgv465a.top/tvlogo/CCTV-1.png
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
@@ -975,6 +975,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 江西新闻	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png
 江西经济生活	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png
 江门综合	https://www.xn--rgv465a.top/tvlogo/江门综合.png
+江阴新闻综合	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/073924711a94.png
 汶川新闻综合	https://www.xn--rgv465a.top/tvlogo/汶川新闻综合.png
 汽摩	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%BD%E6%91%A9.png
 汾西综合	https://www.xn--rgv465a.top/tvlogo/汾西综合.png
