@@ -1,4 +1,4 @@
-#ver 1798094714
+#ver 1798096076
 2026-08-27 14:06:22	https://www.xn--rgv465a.top/tvlogo/CCTV-1.png
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
@@ -12,6 +12,12 @@ BBCLifestyle	https://raw.githubusercontent.com/fanmingming/live/main/tv/BBCLifes
 BBCWORLDNEWSASIA	https://raw.githubusercontent.com/fanmingming/live/main/tv/BBCWORLDNEWSASIA.png
 BLUEAntExtreme	https://raw.githubusercontent.com/fanmingming/live/main/tv/BLUEAntExtreme.png
 BOOMERANG	https://raw.githubusercontent.com/fanmingming/live/main/tv/BOOMERANG.png
+BRTV i生活	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/f5c814d7c0e0.png
+BRTV影视	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/782139b43b35.png
+BRTV文艺	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/0c0d07487194.png
+BRTV新闻	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/270c5daf8683.png
+BRTV纪实科教	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/d22db8cedb42.png
+BRTV财经	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/84d1da467da0.png
 BeautifulLife	https://raw.githubusercontent.com/fanmingming/live/main/tv/BeautifulLife.png
 BloombergTV	https://raw.githubusercontent.com/fanmingming/live/main/tv/BloombergTV.png
 BlueAntEntertainment	https://raw.githubusercontent.com/fanmingming/live/main/tv/BlueAntEntertainment.png
