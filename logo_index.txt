@@ -1,4 +1,4 @@
-#ver 1798237414
+#ver 1798239444
 2026-08-27 14:06:22	https://www.xn--rgv465a.top/tvlogo/CCTV-1.png
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
@@ -1376,7 +1376,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 风尚购物	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%A3%8E%E5%B0%9A%E8%B4%AD%E7%89%A9.png
 香港卫视	https://www.xn--rgv465a.top/tvlogo/香港卫视.png
 香港国际财经台	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%A6%99%E6%B8%AF%E5%9B%BD%E9%99%85%E8%B4%A2%E7%BB%8F%E5%8F%B0.png
-高尔夫网球	https://www.xn--rgv465a.top/tvlogo/高尔夫网球.png
+高尔夫网球	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png
 魅力足球	https://www.xn--rgv465a.top/tvlogo/魅力足球.png
 鹤壁综合	https://www.xn--rgv465a.top/tvlogo/鹤壁综合.png
 鹤岗新闻综合	https://www.xn--rgv465a.top/tvlogo/鹤岗新闻综合.png
