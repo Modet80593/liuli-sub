@@ -1,4 +1,4 @@
-#ver 1798244408
+#ver 1798249772
 2026-08-27 14:06:22	https://www.xn--rgv465a.top/tvlogo/CCTV-1.png
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
@@ -28,6 +28,7 @@ CCTV4欧洲	https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4%E6%
 CCTV4美洲	https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png
 CCTV8K	https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8K.png
 CCTV卫生健康	https://gcore.jsdelivr.net/gh/taksssss/tv/icon/卫生健康.png
+CCTV央视台球	https://gcore.jsdelivr.net/gh/taksssss/tv/icon/央视台球.png
 CCTV央视文化精品	https://gcore.jsdelivr.net/gh/taksssss/tv/icon/央视文化精品.png
 CETV-1	https://www.xn--rgv465a.top/tvlogo/CETV-1.png
 CETV-2	https://www.xn--rgv465a.top/tvlogo/CETV-2.png
@@ -717,7 +718,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 天龙八部	https://www.xn--rgv465a.top/tvlogo/天龙八部.png
 太谷新闻综合	https://www.xn--rgv465a.top/tvlogo/太谷新闻综合.png
 央广购物	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%AE%E5%B9%BF%E8%B4%AD%E7%89%A9.png
-央视台球	https://www.xn--rgv465a.top/tvlogo/央视台球.png
+央视台球	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png
 央视文件精品	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/0abc863dd859.png
 央视高网	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%AE%E8%A7%86%E9%AB%98%E7%BD%91.png
 女性时尚	https://www.xn--rgv465a.top/tvlogo/女性时尚.png
