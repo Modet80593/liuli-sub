@@ -1,4 +1,4 @@
-#ver 1798382447
+#ver 1798384611
 2026-08-27 14:06:22	https://www.xn--rgv465a.top/tvlogo/CCTV-1.png
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
@@ -535,6 +535,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 优漫卡通频道	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png
 优购物	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BC%98%E8%B4%AD%E7%89%A9.png
 体坛名栏汇	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/cd74dae09cf3.png
+体育休闲频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/b2e6d9cae093.png
 余姚姚江文化	https://www.xn--rgv465a.top/tvlogo/余姚姚江文化.png
 余姚新闻综合	https://www.xn--rgv465a.top/tvlogo/余姚新闻综合.png
 余姚综合	https://www.xn--rgv465a.top/tvlogo/余姚综合.png
@@ -549,6 +550,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 光山综合	https://www.xn--rgv465a.top/tvlogo/光山综合.png
 全纪实	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%A8%E7%BA%AA%E5%AE%9E.png
 公共新闻频道	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%85%AC%E5%85%B1%E6%96%B0%E9%97%BB.png
+公共频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/74c4f36e9a84.png
 公视	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%AC%E8%A7%86.png
 公视戏剧台	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%AC%E8%A7%86%E6%88%8F%E5%89%A7%E5%8F%B0.png
 六合新闻综合	https://www.xn--rgv465a.top/tvlogo/六合新闻综合.png
@@ -878,6 +880,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 新视觉	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E8%A7%86%E8%A7%89.png
 新野综合	https://www.xn--rgv465a.top/tvlogo/新野综合.png
 新闻综合	https://www.xn--rgv465a.top/tvlogo/新闻综合.png
+新闻频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/af8bf00d1348.png
 方城一套	https://www.xn--rgv465a.top/tvlogo/方城一套.png
 旅游卫视	https://gcore.jsdelivr.net/gh/taksssss/tv/icon/旅游卫视.png
 无线新闻	https://www.xn--rgv465a.top/tvlogo/无线新闻.png
@@ -937,6 +940,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 欢腾购物	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%AC%A2%E8%85%BE%E8%B4%AD%E7%89%A9.png
 武义新闻综合	https://www.xn--rgv465a.top/tvlogo/武义新闻综合.png
 武乡新闻综合	https://www.xn--rgv465a.top/tvlogo/武乡新闻综合.png
+武术频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/e531c385b001.png
 武汉一台新闻综合	https://www.xn--rgv465a.top/tvlogo/武汉一台新闻综合.png
 武汉二台电视剧	https://www.xn--rgv465a.top/tvlogo/武汉二台电视剧.png
 武汉四台经济	https://www.xn--rgv465a.top/tvlogo/武汉四台经济.png
@@ -945,6 +949,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 武清综合	https://www.xn--rgv465a.top/tvlogo/武清综合.png
 武进生活	https://www.xn--rgv465a.top/tvlogo/武进生活.png
 每日影院	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%AF%8F%E6%97%A5%E5%BD%B1%E9%99%A2.png
+民生频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/989756f115ec.png
 民视	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86.png
 民视台湾台	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png
 民视新闻台	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png
@@ -1008,6 +1013,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 泉州都市生活	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B3%89%E5%B7%9E%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB.png
 泌阳新闻综合	https://www.xn--rgv465a.top/tvlogo/泌阳新闻综合.png
 法治天地	https://gitee.com/suxuang/logo/raw/master/mylogo/法治天地.png
+法治频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/7b73d9cdb23f.png
 泗洪新闻综合	https://www.xn--rgv465a.top/tvlogo/泗洪新闻综合.png
 泗阳资讯	https://www.xn--rgv465a.top/tvlogo/泗阳资讯.png
 泰州一套	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B3%B0%E5%B7%9E%E4%B8%80%E5%A5%97.png
@@ -1152,6 +1158,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 生活时尚	https://www.xn--rgv465a.top/tvlogo/生活时尚.png
 田东综合	https://www.xn--rgv465a.top/tvlogo/田东综合.png
 电竞天堂	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%94%B5%E7%AB%9E%E5%A4%A9%E5%A0%82.png
+电视剧频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/0ef85f59351b.png
 电视指南	https://www.xn--rgv465a.top/tvlogo/电视指南.png
 登封综合	https://www.xn--rgv465a.top/tvlogo/登封综合.png
 白银综合	https://www.xn--rgv465a.top/tvlogo/白银综合.png
@@ -1289,6 +1296,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 郏县综合	https://www.xn--rgv465a.top/tvlogo/郏县综合.png
 郸城新闻综合	https://www.xn--rgv465a.top/tvlogo/郸城新闻综合.png
 都市剧场	https://www.xn--rgv465a.top/tvlogo/都市剧场.png
+都市频道	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/4111c0344460.png
 鄂尔多斯	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF.png
 鄂尔多斯新闻综合	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png
 鄂尔多斯经济服务	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF%E7%BB%8F%E6%B5%8E%E6%9C%8D%E5%8A%A1.png
