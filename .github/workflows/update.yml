@@ -69,6 +69,11 @@ jobs:
           fi
           python3 src/scripts/detect_notice.py --only-new --append-block -n 400 -w 8 || true
 
+      # 台标自动补图：只读固定名单的台名、只下载图标，绝不采集直播地址。
+      # 台数不变时脚本发现图都在就直接跳过，几乎零成本；失败也不影响构建。
+      - name: 台标自动补图（只搬图标，不搬源）
+        run: python3 src/scripts/import_logos.py || true
+
       - name: 拉取上游并生成订阅（脚本以 src 为根）
         env:
           SRC_MASK: ${{ secrets.SRC_MASK }}
