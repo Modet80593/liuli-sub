@@ -1,4 +1,4 @@
-#ver 1798473704
+#ver 1798474413
 2026-08-27 14:06:22	https://www.xn--rgv465a.top/tvlogo/CCTV-1.png
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
@@ -22,6 +22,7 @@ BeautifulLife	https://raw.githubusercontent.com/fanmingming/live/main/tv/Beautif
 BloombergTV	https://raw.githubusercontent.com/fanmingming/live/main/tv/BloombergTV.png
 BlueAntEntertainment	https://raw.githubusercontent.com/fanmingming/live/main/tv/BlueAntEntertainment.png
 CBN幸福剧场	https://raw.githubusercontent.com/fanmingming/live/main/tv/CBN%E5%B9%B8%E7%A6%8F%E5%89%A7%E5%9C%BA.png
+CCTV-中国天气	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/0e9d7e8cf77d.png
 CCTV1	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/3d8e093d50b1.png
 CCTV10	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/2538c1b412bd.png
 CCTV11	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/19133fadde9b.png
@@ -46,8 +47,10 @@ CCTV8	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/9ff9
 CCTV8K	https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8K.png
 CCTV9	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/bf747874f5d0.png
 CCTV卫生健康	https://gcore.jsdelivr.net/gh/taksssss/tv/icon/卫生健康.png
+CCTV发现之旅	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/717448665786.png
 CCTV央视台球	https://gcore.jsdelivr.net/gh/taksssss/tv/icon/央视台球.png
 CCTV央视文化精品	https://gcore.jsdelivr.net/gh/taksssss/tv/icon/央视文化精品.png
+CCTV风云音乐	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/319f7aa1a28b.png
 CETV-1	https://www.xn--rgv465a.top/tvlogo/CETV-1.png
 CETV-2	https://www.xn--rgv465a.top/tvlogo/CETV-2.png
 CETV-3	https://www.xn--rgv465a.top/tvlogo/CETV-3.png
@@ -1191,6 +1194,7 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 焦作公共	https://www.xn--rgv465a.top/tvlogo/焦作公共.png
 焦作教育	https://www.xn--rgv465a.top/tvlogo/焦作教育.png
 焦作综合	https://www.xn--rgv465a.top/tvlogo/焦作综合.png
+熊猫频道01高清	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/581635a0a7f3.png
 熊猫频道1	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/024d2200c373.png
 熊猫频道10	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/d66fde4a2cbc.png
 熊猫频道2	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/379303c15c95.png
