@@ -100,6 +100,10 @@ jobs:
         run: |
           mkdir -p sources logos/gen
           cp -a src/sources/. sources/
+          # 只允许 liuli.dat：早期按运营商拆的 mobile/unicom/backup 若被上游残留带回来，这里直接清掉。
+          for f in mobile.dat unicom.dat backup.dat; do
+            if [ -f "sources/$f" ]; then echo "清掉历史遗留产物 sources/$f"; rm -f "sources/$f"; fi
+          done
           cp -f src/logo_index.txt logo_index.txt
           if [ -d src/logos/gen ]; then cp -a src/logos/gen/. logos/gen/; fi
           ls -l sources logo_index.txt | head -10

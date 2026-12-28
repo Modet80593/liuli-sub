@@ -3,7 +3,7 @@
 本仓库**只放构建产物**，不放配方：上游抓取、筛选、同名合并、分类拆分的种子与脚本在私有仓库
 `Modet80593/liuli-src`。公开仓库里没有明文清单、没有构建脚本，因此被整仓复制也拿不到可重建的内容。
 
-GitHub Actions 每 6 小时（cron `13 */6 * * *`）在本仓库跑一次构建：检出私有配方 → 生成加密产物 →
+GitHub Actions 每小时（cron `13 * * * *`）在本仓库跑一次构建：检出私有配方 → 生成加密产物 →
 回写配方里的台标清单变化 → 把产物提交到本仓库。
 
 ---
@@ -12,17 +12,18 @@ GitHub Actions 每 6 小时（cron `13 */6 * * *`）在本仓库跑一次构建�
 
 | 用途 | 地址 |
 |---|---|
-| 广东移动 | `https://raw.githubusercontent.com/Modet80593/liuli-sub/main/sources/mobile.dat` |
-| 广东联通 | `https://raw.githubusercontent.com/Modet80593/liuli-sub/main/sources/unicom.dat` |
-| 通用兜底 | `https://raw.githubusercontent.com/Modet80593/liuli-sub/main/sources/backup.dat` |
+| 琉璃源（唯一订阅） | `https://raw.githubusercontent.com/Modet80593/liuli-sub/main/sources/liuli.dat` |
 | 台标索引 | `https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logo_index.txt` |
+
+App 只认这一个订阅：`sources/liuli.dat` 就是完整台表，主卡 + 备用线路全在里面。
+历史上按运营商拆的 `mobile.dat` / `unicom.dat` / `backup.dat` 已删除，不再生成，也不再出现在 App 的源列表里。
 
 `.dat` 是 XOR 加密后的 M3U（掩码只存在构建环境的 Secret `SRC_MASK` 与 App 里），
 不是给人直接打开的文本；App 运行时解密。
 
 ## 二、目录
 
-- `sources/*.dat` — 加密订阅产物（每 6 小时重生成）
+- `sources/liuli.dat` — 加密订阅产物（唯一一份，每小时重生成）
 - `logo_index.txt` — 台标索引（频道名 → 台标地址）
 - `logos/gen/` — 构建期生成的文字台标图
 - `.github/workflows/` — `update-sources`（构建）、`keepalive`（防 60 天无活动停用定时任务）
