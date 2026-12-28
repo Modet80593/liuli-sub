@@ -1,4 +1,4 @@
-#ver 1798475131
+#ver 1798476484
 2026-08-27 14:06:22	https://www.xn--rgv465a.top/tvlogo/CCTV-1.png
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
@@ -54,7 +54,7 @@ CCTV风云音乐	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/log
 CETV-1	https://www.xn--rgv465a.top/tvlogo/CETV-1.png
 CETV-2	https://www.xn--rgv465a.top/tvlogo/CETV-2.png
 CETV-3	https://www.xn--rgv465a.top/tvlogo/CETV-3.png
-CETV-4	https://live.fanmingming.cn/tv/CETV4.png
+CETV-4	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/728075f7e1cb.png
 CETV1	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/5dac0041b94f.png
 CETV2	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/59775e060bb6.png
 CETV3	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/e5264e1b4007.png
@@ -64,7 +64,7 @@ CGTNDoc	https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTNDoc.png
 CGTN俄语	https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN%E4%BF%84%E8%AF%AD.png
 CGTN法语	https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN%E6%B3%95%E8%AF%AD.png
 CGTN纪录	https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN%E7%BA%AA%E5%BD%95.png
-CGTN英语	https://live.fanmingming.com/tv/CGTN.png
+CGTN英语	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/f1ad7ab0efa0.png
 CGTN西语	https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN%E8%A5%BF%E8%AF%AD.png
 CGTN记录	https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN%E8%AE%B0%E5%BD%95.png
 CGTN阿语	https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN%E9%98%BF%E8%AF%AD.png
@@ -191,7 +191,7 @@ IPTV经典电影	https://www.xn--rgv465a.top/tvlogo/IPTV经典电影.png
 IPTV谍战剧场	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dfa8e7c78fd8.png
 IPTV野外	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/b2ae87be2788.png
 IPTV魅力时尚	https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV%E9%AD%85%E5%8A%9B%E6%97%B6%E5%B0%9A.png
-J2	https://www.xn--rgv465a.top/tvlogo/J2.png
+J2	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/7f132d501fb9.png
 JCYS	https://raw.githubusercontent.com/fanmingming/live/main/tv/JCYS.png
 JETVariety	https://raw.githubusercontent.com/fanmingming/live/main/tv/JETVariety.png
 JJ斗地主	https://www.xn--rgv465a.top/tvlogo/JJ斗地主.png
@@ -804,16 +804,16 @@ zgjt	https://raw.githubusercontent.com/fanmingming/live/main/tv/zgjt.png
 小舞点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/73a94556b033.png
 小飞飞流行DJ音乐	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dc1e5158ac36.png
 山东体育	https://www.xn--rgv465a.top/tvlogo/山东体育.png
-山东农科	https://i.imgur.com/EY2zH06.png
+山东农科	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/d9c0c56c5eb3.png
 山东卫视	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/28502a1b6bf5.png
-山东少儿	https://i.imgur.com/ph7YKNa.png
+山东少儿	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/be385da23a61.png
 山东教育	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/57ed30cc494f.png
 山东教育卫视	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/fe4c58c8b01c.png
 山东文旅	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E6%96%87%E6%97%85.png
 山东新闻	https://www.xn--rgv465a.top/tvlogo/山东新闻.png
-山东生活	https://i.imgur.com/bWPiC14.png
-山东综艺	https://i.imgur.com/a2XK8N9.png
-山东齐鲁	https://i.imgur.com/U9wNMmm.png
+山东生活	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/7c69e464204a.png
+山东综艺	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/ad427e00992a.png
+山东齐鲁	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/14d7ac76bc33.png
 山西卫视	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/2aeb585ccaca.png
 山西影视	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%BD%B1%E8%A7%86.png
 山西文体生活	https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png
