@@ -1,7 +1,9 @@
 name: daily-sources
 
 # 每天一次：抓第三方整理站 → 归一化快照 → 对现有频道候选线验活测速
-# 只写私有仓 liuli-src（seed/daily/*.txt、seed/speed.json、seed/whitelist.txt），不碰产物
+# 只写私有仓 liuli-src（seed/daily/*.txt、seed/daily/runner_speed.json、seed/whitelist.txt），不碰产物
+# 注意：runner 跑在境外出口，它的测速只另存到 seed/daily/runner_speed.json，
+# 绝不覆盖 seed/speed.json —— 那是手机实测（移动/联通网内），构建排序的唯一真源。
 on:
   schedule:
     - cron: "10 3 * * *"
@@ -32,9 +34,10 @@ jobs:
       - name: 抓取 + 归一化
         run: python3 src/scripts/fetch_daily.py
 
-      - name: 验活测速
+      - name: 验活测速（境外自测，另存不覆盖手机数据）
         env:
           PROBE_WORKERS: "8"
+          SPEED_OUT: "daily/runner_speed.json"
         run: python3 src/scripts/probe_daily.py
 
       - name: 回写配方仓
@@ -42,7 +45,7 @@ jobs:
           cd src
           git config user.name "liuli-sub-bot"
           git config user.email "liuli-sub-bot@users.noreply.github.com"
-          git add seed/daily seed/speed.json seed/whitelist.txt 2>/dev/null || true
+          git add seed/daily seed/whitelist.txt 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "无变化"
             exit 0
