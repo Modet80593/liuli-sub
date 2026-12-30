@@ -70,7 +70,10 @@ else
   git -C "$REPO" rebase --abort 2>/dev/null || true
   git -C "$REPO" checkout -- seed/speed.json 2>/dev/null || true
   git -C "$REPO" checkout -- seed/daily 2>/dev/null || true
-  if git -C "$REPO" -c rebase.autoStash=true pull --rebase -q origin main 2>/dev/null; then
+  # -X theirs：手机侧「本轮刚探出来的数据」比远端旧快照可信，冲突（几乎只发生在
+  # seed/speed.json 这种整份重写的文件上）就按本地这份落。不加这个选项时，手机攒下
+  # 未推送的 probe(phone-light) 提交会跟远端改动正面撞车，rebase 直接停在半路。
+  if git -C "$REPO" -c rebase.autoStash=true pull --rebase -X theirs -q origin main 2>/dev/null; then
     say "  已更新到 $(git -C "$REPO" rev-parse --short HEAD) $(git -C "$REPO" log -1 --format=%s)"
   else
     # 还有别的冲突（比如某次手工改过脚本）就别硬撑：把本地未提交的改动 stash 掉，
