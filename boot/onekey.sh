@@ -61,9 +61,29 @@ if [ ! -d "$REPO/.git" ]; then
 else
   # rebase.autoStash：手机上常年有 .done.* / run.log 这类未跟踪或改过的本地文件，
   # 不自动 stash 时 pull 会直接报「本地有改动」，随后整轮抓源被跳过——历史上就是这么静默停掉的。
-  git -C "$REPO" -c rebase.autoStash=true pull --rebase -q origin main 2>/dev/null \
-    && say "  已更新到 $(git -C "$REPO" rev-parse --short HEAD) $(git -C "$REPO" log -1 --format=%s)" \
-    || { say "  [warn] 拉取失败（网络或本地冲突），先用手机上的现有版本继续"; git -C "$REPO" rebase --abort 2>/dev/null || true; }
+  #
+  # 但 seed/speed.json 与 seed/daily/ 是**跟踪文件**，手机每跑一轮就把它们整份重写：
+  # 两个人（手机、CI）都改过同一个 1.8MB 的 JSON，autostash 应用回去时必冲突
+  # （2026-12-30 实测：CONFLICT (content): Merge conflict in seed/speed.json → 拉取失败）。
+  # 这两样都是「本轮探完就重写」的数据，本地那份丢了不影响任何东西，所以拉之前先还原成
+  # 仓库版本，让 pull 干净落地；真丢了下一轮探活也会重新生成。
+  git -C "$REPO" rebase --abort 2>/dev/null || true
+  git -C "$REPO" checkout -- seed/speed.json 2>/dev/null || true
+  git -C "$REPO" checkout -- seed/daily 2>/dev/null || true
+  if git -C "$REPO" -c rebase.autoStash=true pull --rebase -q origin main 2>/dev/null; then
+    say "  已更新到 $(git -C "$REPO" rev-parse --short HEAD) $(git -C "$REPO" log -1 --format=%s)"
+  else
+    # 还有别的冲突（比如某次手工改过脚本）就别硬撑：把本地未提交的改动 stash 掉，
+    # 直接对齐远端。手机侧唯一不可重建的东西是 .done.* 与 run.log，它们本来就不进仓库。
+    say "  [warn] 拉取仍有冲突，改为 stash + 对齐远端"
+    git -C "$REPO" rebase --abort 2>/dev/null || true
+    git -C "$REPO" stash -u -q 2>/dev/null || true
+    git -C "$REPO" fetch -q origin main 2>/dev/null || true
+    git -C "$REPO" reset --hard origin/main -q 2>/dev/null \
+      && say "  已强制对齐到 $(git -C "$REPO" rev-parse --short HEAD)" \
+      || say "  [warn] 对齐失败（网络？），先用手机上的现有版本继续"
+    git -C "$REPO" stash drop -q 2>/dev/null || true
+  fi
 fi
 
 # ---------- 3. 密钥自检 ----------
