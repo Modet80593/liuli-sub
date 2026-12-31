@@ -1,4 +1,4 @@
-#ver 1798668928
+#ver 1798680443
 2026-08-27 14:06:22	https://www.xn--rgv465a.top/tvlogo/CCTV-1.png
 24小时城市联赛轮播台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/dbafe161f8b2.png
 24小时点歌台	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/27fcf85adf27.png
@@ -72,6 +72,7 @@ CHC动作电影	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logo
 CHC家庭影院	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/b0f988110099.png
 CHC影迷电影	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/0c6c955ede88.png
 CHC高清电影	https://raw.githubusercontent.com/fanmingming/live/main/tv/CHC%E9%AB%98%E6%B8%85%E7%94%B5%E5%BD%B1.png
+CHN|  OPERA	https://raw.githubusercontent.com/Modet80593/liuli-sub/main/logos/gen/61a2cd1eabe4.png
 CI罪案侦查频道	https://raw.githubusercontent.com/fanmingming/live/main/tv/CI%E7%BD%AA%E6%A1%88%E4%BE%A6%E6%9F%A5%E9%A2%91%E9%81%93.png
 CLTV	https://raw.githubusercontent.com/fanmingming/live/main/tv/CLTV.png
 CNBC	https://raw.githubusercontent.com/fanmingming/live/main/tv/CNBC.png
